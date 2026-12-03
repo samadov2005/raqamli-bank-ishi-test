@@ -1,0 +1,3305 @@
+{
+  "title": "4-KURS BIA-72k/23, BIA-73k/23, BIA-74/23 va BIA-75/23 GURUHLARI UCHUN “RAQAMLI BANK ISHI”  FANIDAN TEST SAVOLLARI (formula yoki rasm ko’rinishidagi savollar yoki mavjud emas)`",
+  "questions": [
+    {
+      "id": 1,
+      "question": "“Raqamli bank” tushunchasining eng to‘g‘ri mazmunini aniqlang.",
+      "options": [
+        "bank xizmatlarini asosan raqamli kanallar va texnologiyalar orqali ko‘rsatadigan bank modeli",
+        "hisoblash resurslari va dasturiy xizmatlarni tarmoq orqali talab asosida taqdim etish modeli",
+        "turli dasturiy tizimlarning standart qoidalar asosida o‘zaro ma’lumot almashish interfeysi",
+        "moliyaviy xizmatlarni texnologiyalar yordamida yaratish va takomillashtirish sohasi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 2,
+      "question": "Bank xodimi “Fintex” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "moliyaviy xizmatlarni texnologiyalar yordamida yaratish, takomillashtirish va samarali taqdim etish sohasi",
+        "faqat bank filiallarida naqd pul bilan ishlash tizimi",
+        "faqat sug‘urta polislarini qog‘oz shaklida rasmiylashtirish usuli",
+        "bank binolarini texnik ekspluatatsiya qilish jarayoni"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 3,
+      "question": "Raqamli banklar va fintexga kirish doirasida quyidagi masala ko‘rib chiqilmoqda: “Neobank” tushunchasiga mos ta’rifni aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "asosan mobil va raqamli platformalar orqali xizmat ko‘rsatadigan, odatda keng jismoniy filiallar tarmog‘iga ega bo‘lmagan bank modeli",
+        "faqat markaziy banklar o‘rtasidagi hisob-kitob tizimi",
+        "faqat qimmatli qog‘ozlarni saqlash bilan shug‘ullanuvchi tashkilot",
+        "internetga ulanmagan an’anaviy kassalar tarmog‘i"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 4,
+      "question": "Amaliy vaziyatda mutaxassis Open Bankingni to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "mijoz roziligi asosida bank ma’lumotlari va xizmatlariga standart APIlar orqali vakolatli uchinchi tomonlar kirishini ta’minlash",
+        "bank ma’lumotlarini barcha tashqi tizimlardan to‘liq yopish",
+        "faqat naqd pul operatsiyalarini amalga oshirish",
+        "bank xizmatlarini faqat bitta jismoniy filialda ko‘rsatish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 5,
+      "question": "Quyidagi variantlarni taqqoslang. “API” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "turli dasturiy tizimlarning standart qoidalar asosida o‘zaro ma’lumot almashish interfeysi",
+        "bank xizmatlarini asosan raqamli kanallar va texnologiyalar orqali ko‘rsatadigan bank modeli",
+        "sug‘urta xizmatlarida innovatsion texnologiyalarni qo‘llash",
+        "bir nechta ishtirokchi guruhlarini yagona raqamli muhitda bog‘laydigan biznes modeli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 6,
+      "question": "Bankda qaror qabul qilish jarayonida “moliyaviy xizmatlarni nomoliyaviy platforma yoki mahsulot ichiga integratsiya qilish” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Embedded finance",
+        "Open Banking",
+        "Mobil banking",
+        "RegTech"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 7,
+      "question": "InsurTechga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "sug‘urta xizmatlarida innovatsion texnologiyalarni qo‘llash",
+        "g‘oyani real foydalanuvchilar bilan tekshirish uchun zarur minimal funksiyalarga ega mahsulot versiyasi",
+        "hisoblash resurslari va dasturiy xizmatlarni tarmoq orqali talab asosida taqdim etish modeli",
+        "bank xizmatlarini veb-interfeys orqali masofadan olish kanali"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 8,
+      "question": "Raqamli bank amaliyotida regulyativ talablarni bajarish va compliance jarayonlarini texnologiyalar yordamida avtomatlashtirish uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "RegTech",
+        "Open Banking",
+        "Raqamli transformatsiya",
+        "Agile"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 9,
+      "question": "Tahliliy savol: “Big Data” tushunchasining eng to‘g‘ri mazmunini aniqlang. Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "katta hajm, tezlik va xilma-xillik bilan tavsiflanadigan ma’lumotlar majmui va uni qayta ishlash yondashuvlari",
+        "sug‘urta xizmatlarida innovatsion texnologiyalarni qo‘llash",
+        "odatda jismoniy filiallar tarmog‘isiz, mobil platformaga tayanuvchi raqamli bank",
+        "bank xizmatlarini veb-interfeys orqali masofadan olish kanali"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 10,
+      "question": "Kasbiy vaziyat: bank mutaxassisi hisoblash resurslari va dasturiy xizmatlarni tarmoq orqali talab asosida taqdim etish modeli bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Bulutli texnologiyalar",
+        "RegTech",
+        "Neobank",
+        "Biometrik autentifikatsiya"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 11,
+      "question": "Tushunchalarni farqlash uchun “Biometrik autentifikatsiya” tushunchasining eng to‘g‘ri mazmunini aniqlang. Eng aniq variantni belgilang.",
+      "options": [
+        "yuz, barmoq izi yoki boshqa biologik belgilar orqali shaxsni tekshirish usuli",
+        "banklar, startaplar, texnologik kompaniyalar, regulyatorlar va mijozlar o‘rtasidagi o‘zaro aloqalar muhiti",
+        "bank xizmatlarini veb-interfeys orqali masofadan olish kanali",
+        "moliyaviy xizmatlarni nomoliyaviy platforma yoki mahsulot ichiga integratsiya qilish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 12,
+      "question": "Raqamli banklar va fintexga kirish bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “bank xizmatlaridan mobil ilova orqali foydalanish shakli”?",
+      "options": [
+        "Mobil banking",
+        "Embedded finance",
+        "Big Data",
+        "Neobank"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 13,
+      "question": "Nazariy bilimni tekshirish: “Internet banking” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "bank xizmatlarini veb-interfeys orqali masofadan olish kanali",
+        "katta hajm, tezlik va xilma-xillik bilan tavsiflanadigan ma’lumotlar majmui va uni qayta ishlash yondashuvlari",
+        "bank biznes modeli, jarayonlari va mijoz tajribasini raqamli texnologiyalar asosida tizimli o‘zgartirish",
+        "regulyativ talablarni bajarish va compliance jarayonlarini texnologiyalar yordamida avtomatlashtirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 14,
+      "question": "Bank xodimi “bank biznes modeli, jarayonlari va mijoz tajribasini raqamli texnologiyalar asosida tizimli o‘zgartirish” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Raqamli transformatsiya",
+        "Biometrik autentifikatsiya",
+        "Fintex",
+        "Internet banking"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 15,
+      "question": "Raqamli banklar va fintexga kirish doirasida quyidagi masala ko‘rib chiqilmoqda: “Platforma biznes modeli” tushunchasining eng to‘g‘ri mazmunini aniqlang. Eng maqbul javobni tanlang.",
+      "options": [
+        "bir nechta ishtirokchi guruhlarini yagona raqamli muhitda bog‘laydigan biznes modeli",
+        "g‘oyani real foydalanuvchilar bilan tekshirish uchun zarur minimal funksiyalarga ega mahsulot versiyasi",
+        "sug‘urta xizmatlarida innovatsion texnologiyalarni qo‘llash",
+        "yuz, barmoq izi yoki boshqa biologik belgilar orqali shaxsni tekshirish usuli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "question": "Amaliy vaziyatda mutaxassis banklar, startaplar, texnologik kompaniyalar, regulyatorlar va mijozlar o‘rtasidagi o‘zaro aloqalar muhitini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Fintex ekotizimi",
+        "API",
+        "MVP",
+        "Big Data"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 17,
+      "question": "Quyidagi variantlarni taqqoslang. “Raqamli identifikatsiya” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "mijoz shaxsini elektron vositalar orqali aniqlash va tasdiqlash jarayoni",
+        "bank biznes modeli, jarayonlari va mijoz tajribasini raqamli texnologiyalar asosida tizimli o‘zgartirish",
+        "g‘oyani real foydalanuvchilar bilan tekshirish uchun zarur minimal funksiyalarga ega mahsulot versiyasi",
+        "bank xizmatlarini veb-interfeys orqali masofadan olish kanali"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 18,
+      "question": "Bankda qaror qabul qilish jarayonida “mahsulot va jarayonlarni mijoz ehtiyoji va qiymati atrofida tashkil etish yondashuvi” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Customer-centricity",
+        "Fintex ekotizimi",
+        "Neobank",
+        "Raqamli identifikatsiya"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 19,
+      "question": "Agilega mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "mahsulotni qisqa iteratsiyalar va muntazam feedback asosida rivojlantirish yondashuvi",
+        "moliyaviy xizmatlarni nomoliyaviy platforma yoki mahsulot ichiga integratsiya qilish",
+        "odatda jismoniy filiallar tarmog‘isiz, mobil platformaga tayanuvchi raqamli bank",
+        "bank biznes modeli, jarayonlari va mijoz tajribasini raqamli texnologiyalar asosida tizimli o‘zgartirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 20,
+      "question": "Raqamli bank amaliyotida g‘oyani real foydalanuvchilar bilan tekshirish uchun zarur minimal funksiyalarga ega mahsulot versiyasi uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "MVP",
+        "Big Data",
+        "Raqamli bank",
+        "Raqamli identifikatsiya"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 21,
+      "question": "Tahliliy savol: “Core Banking System” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "hisobvaraqlar, tranzaksiyalar va asosiy bank operatsiyalarini yurituvchi markaziy axborot tizimi",
+        "tizimlar o‘rtasida asinxron xabar almashinuvini tashkil etuvchi vosita",
+        "API so‘rovlarini boshqarish, marshrutlash va himoyalashga xizmat qiluvchi komponent",
+        "keluvchi trafikni bir nechta server o‘rtasida taqsimlovchi komponent"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 22,
+      "question": "Kasbiy vaziyat: bank mutaxassisi mijoz yoki xodim bevosita ko‘radigan va foydalanadigan interfeys qatlami bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Frontend",
+        "Core Banking System",
+        "Observability",
+        "Data Lake"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 23,
+      "question": "Tushunchalarni farqlash uchun “Backend” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "biznes mantiqi, ma’lumotlarni qayta ishlash va server funksiyalarini bajaruvchi qatlam",
+        "strukturaviy ma’lumotlarni saqlash, qidirish va boshqarish tizimi",
+        "tizimlar o‘rtasida asinxron xabar almashinuvini tashkil etuvchi vosita",
+        "log, metric va trace orqali tizim ichki holatini kuzatish imkoniyati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 24,
+      "question": "Raqamli bank arxitekturasi bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “turli tizimlar o‘rtasida integratsiya va ma’lumot almashinuvini ta’minlovchi oraliq qatlam”?",
+      "options": [
+        "Middleware",
+        "DevOps",
+        "Observability",
+        "Core Banking System"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 25,
+      "question": "Nazariy bilimni tekshirish: “API Gateway” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "API so‘rovlarini boshqarish, marshrutlash va himoyalashga xizmat qiluvchi komponent",
+        "tizimlar o‘rtasida asinxron xabar almashinuvini tashkil etuvchi vosita",
+        "turli tizimlar o‘rtasida integratsiya va ma’lumot almashinuvini ta’minlovchi oraliq qatlam",
+        "ilova va uning bog‘liqliklarini izolyatsiyalangan muhitda ishga tushirish birligi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 26,
+      "question": "Bank xodimi “ilovani kichik, mustaqil joylashtiriladigan xizmatlarga ajratish arxitektura yondashuvi” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Microservices",
+        "Backend",
+        "DevOps",
+        "CI/CD"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 27,
+      "question": "Raqamli bank arxitekturasi doirasida quyidagi masala ko‘rib chiqilmoqda: “Monolit arxitektura” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "asosiy funksiyalar bitta yirik dasturiy blokda birlashtirilgan arxitektura",
+        "API so‘rovlarini boshqarish, marshrutlash va himoyalashga xizmat qiluvchi komponent",
+        "so‘rov yuborilishi bilan javob olinishi o‘rtasidagi kechikish",
+        "ilovani kichik, mustaqil joylashtiriladigan xizmatlarga ajratish arxitektura yondashuvi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 28,
+      "question": "Amaliy vaziyatda mutaxassis strukturaviy ma’lumotlarni saqlash, qidirish va boshqarish tizimini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Ma’lumotlar bazasi",
+        "Monolit arxitektura",
+        "DevOps",
+        "CI/CD"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 29,
+      "question": "Quyidagi variantlarni taqqoslang. “Data Warehouse” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "tahlil va hisobot uchun turli manbalardan tarixiy ma’lumotlarni birlashtiruvchi ombor",
+        "log, metric va trace orqali tizim ichki holatini kuzatish imkoniyati",
+        "kodni uzluksiz integratsiya qilish, testlash va yetkazib berishni avtomatlashtirish amaliyoti",
+        "yuklama oshganda resurslarni mos ravishda kengaytirish qobiliyati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 30,
+      "question": "Bankda qaror qabul qilish jarayonida “katta hajmdagi xom va turli formatdagi ma’lumotlarni saqlash muhiti” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Data Lake",
+        "Backend",
+        "Core Banking System",
+        "Load balancer"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 31,
+      "question": "Message brokerga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "tizimlar o‘rtasida asinxron xabar almashinuvini tashkil etuvchi vosita",
+        "mijoz yoki xodim bevosita ko‘radigan va foydalanadigan interfeys qatlami",
+        "hisobvaraqlar, tranzaksiyalar va asosiy bank operatsiyalarini yurituvchi markaziy axborot tizimi",
+        "biznes mantiqi, ma’lumotlarni qayta ishlash va server funksiyalarini bajaruvchi qatlam"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 32,
+      "question": "Raqamli bank amaliyotida keluvchi trafikni bir nechta server o‘rtasida taqsimlovchi komponent uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Load balancer",
+        "Message broker",
+        "Observability",
+        "Backend"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 33,
+      "question": "Tahliliy savol: “Container” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "ilova va uning bog‘liqliklarini izolyatsiyalangan muhitda ishga tushirish birligi",
+        "API so‘rovlarini boshqarish, marshrutlash va himoyalashga xizmat qiluvchi komponent",
+        "dastur ishlab chiqish va ekspluatatsiya jarayonlarini integratsiyalashgan holda avtomatlashtirish yondashuvi",
+        "asosiy funksiyalar bitta yirik dasturiy blokda birlashtirilgan arxitektura"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 34,
+      "question": "Kasbiy vaziyat: bank mutaxassisi ko‘p sonli container yoki servislarni avtomatik boshqarish jarayoni bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Orchestration",
+        "Monolit arxitektura",
+        "Middleware",
+        "High Availability"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 35,
+      "question": "Tushunchalarni farqlash uchun “High Availability” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "tizimning nosozliklarda ham xizmat ko‘rsatishni davom ettirish qobiliyati",
+        "ko‘p sonli container yoki servislarni avtomatik boshqarish jarayoni",
+        "keluvchi trafikni bir nechta server o‘rtasida taqsimlovchi komponent",
+        "dastur ishlab chiqish va ekspluatatsiya jarayonlarini integratsiyalashgan holda avtomatlashtirish yondashuvi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 36,
+      "question": "Raqamli bank arxitekturasi bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “yuklama oshganda resurslarni mos ravishda kengaytirish qobiliyati”?",
+      "options": [
+        "Scalability",
+        "Frontend",
+        "Middleware",
+        "Container"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 37,
+      "question": "Nazariy bilimni tekshirish: “Latency” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "so‘rov yuborilishi bilan javob olinishi o‘rtasidagi kechikish",
+        "tizimning nosozliklarda ham xizmat ko‘rsatishni davom ettirish qobiliyati",
+        "asosiy funksiyalar bitta yirik dasturiy blokda birlashtirilgan arxitektura",
+        "kodni uzluksiz integratsiya qilish, testlash va yetkazib berishni avtomatlashtirish amaliyoti"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 38,
+      "question": "Bank xodimi “log, metric va trace orqali tizim ichki holatini kuzatish imkoniyati” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Observability",
+        "Ma’lumotlar bazasi",
+        "High Availability",
+        "Data Warehouse"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 39,
+      "question": "Raqamli bank arxitekturasi doirasida quyidagi masala ko‘rib chiqilmoqda: “DevOps” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "dastur ishlab chiqish va ekspluatatsiya jarayonlarini integratsiyalashgan holda avtomatlashtirish yondashuvi",
+        "log, metric va trace orqali tizim ichki holatini kuzatish imkoniyati",
+        "hisobvaraqlar, tranzaksiyalar va asosiy bank operatsiyalarini yurituvchi markaziy axborot tizimi",
+        "mijoz yoki xodim bevosita ko‘radigan va foydalanadigan interfeys qatlami"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 40,
+      "question": "Amaliy vaziyatda mutaxassis kodni uzluksiz integratsiya qilish, testlash va yetkazib berishni avtomatlashtirish amaliyotini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "CI/CD",
+        "Observability",
+        "Orchestration",
+        "Scalability"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 41,
+      "question": "Quyidagi variantlarni taqqoslang. “Event-driven architecture” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "tizim komponentlari hodisalar yuz berishiga javoban ishlaydigan arxitektura",
+        "katta uzilish yoki falokatdan keyin IT xizmatlarini tiklash rejasi va vositalari",
+        "HTTP tamoyillariga asoslangan resursga yo‘naltirilgan integratsiya usuli",
+        "subyektga faqat vazifasi uchun zarur minimal huquq berish tamoyili"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 42,
+      "question": "Bankda qaror qabul qilish jarayonida “HTTP tamoyillariga asoslangan resursga yo‘naltirilgan integratsiya usuli” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "REST API",
+        "Resilience",
+        "Encryption at rest",
+        "Network segmentation"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 43,
+      "question": "Xatoni aniqlash topshirig‘i: Webhookga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "ma’lum hodisa sodir bo‘lganda boshqa tizimga avtomatik xabar yuborish mexanizmi",
+        "HTTP tamoyillariga asoslangan resursga yo‘naltirilgan integratsiya usuli",
+        "uzilishdan keyin xizmatni tiklash uchun maqsadli maksimal vaqt",
+        "API o‘zgarishlarini mavjud integratsiyalarni buzmasdan boshqarish usuli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 44,
+      "question": "Raqamli bank amaliyotida microservice lar o‘rtasidagi tarmoq aloqalarini boshqarish va kuzatish qatlami uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Service mesh",
+        "Legacy system",
+        "Technical debt",
+        "Resilience"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 45,
+      "question": "Tahliliy savol: “Caching” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "tez-tez kerak bo‘ladigan ma’lumotni tezkor xotirada vaqtincha saqlash usuli",
+        "API o‘zgarishlarini mavjud integratsiyalarni buzmasdan boshqarish usuli",
+        "katta uzilish yoki falokatdan keyin IT xizmatlarini tiklash rejasi va vositalari",
+        "ma’lum hodisa sodir bo‘lganda boshqa tizimga avtomatik xabar yuborish mexanizmi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 46,
+      "question": "Kasbiy vaziyat: bank mutaxassisi asosiy komponent ishdan chiqqanda zaxira komponentga avtomatik o‘tish bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Failover",
+        "REST API",
+        "RPO",
+        "Technical debt"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 47,
+      "question": "Tushunchalarni farqlash uchun “Disaster Recovery” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "katta uzilish yoki falokatdan keyin IT xizmatlarini tiklash rejasi va vositalari",
+        "ma’lumotlarning tiklash uchun yaratiladigan zaxira nusxasi",
+        "tarmoq orqali uzatilayotgan ma’lumotlarni shifrlash",
+        "uzilishdan keyin xizmatni tiklash uchun maqsadli maksimal vaqt"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 48,
+      "question": "Raqamli bank arxitekturasi bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “uzilishdan keyin xizmatni tiklash uchun maqsadli maksimal vaqt”?",
+      "options": [
+        "RTO",
+        "Encryption at rest",
+        "Caching",
+        "SLA"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 49,
+      "question": "Nazariy bilimni tekshirish: “RPO” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "yo‘qotilishi mumkin bo‘lgan ma’lumotning vaqt bo‘yicha maksimal maqbul hajmi",
+        "xizmat sifati va mavjudligi bo‘yicha kelishilgan ko‘rsatkichlar to‘plami",
+        "ma’lum hodisa sodir bo‘lganda boshqa tizimga avtomatik xabar yuborish mexanizmi",
+        "microservice lar o‘rtasidagi tarmoq aloqalarini boshqarish va kuzatish qatlami"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 50,
+      "question": "Bank xodimi “ma’lumotlarning tiklash uchun yaratiladigan zaxira nusxasi” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Backup",
+        "Caching",
+        "Webhook",
+        "IAM"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 51,
+      "question": "Raqamli bank arxitekturasi doirasida quyidagi masala ko‘rib chiqilmoqda: “Encryption at rest” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "saqlanayotgan ma’lumotlarni shifrlash",
+        "xizmat sifati va mavjudligi bo‘yicha kelishilgan ko‘rsatkichlar to‘plami",
+        "ma’lumotlarning tiklash uchun yaratiladigan zaxira nusxasi",
+        "asosiy komponent ishdan chiqqanda zaxira komponentga avtomatik o‘tish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 52,
+      "question": "Amaliy vaziyatda mutaxassis tarmoq orqali uzatilayotgan ma’lumotlarni shifrlashni to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Encryption in transit",
+        "Caching",
+        "RPO",
+        "Service mesh"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 53,
+      "question": "Quyidagi variantlarni taqqoslang. “IAM” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "foydalanuvchi va servis identifikatsiyasi hamda kirish huquqlarini boshqarish tizimi",
+        "ma’lumotlarning tiklash uchun yaratiladigan zaxira nusxasi",
+        "yo‘qotilishi mumkin bo‘lgan ma’lumotning vaqt bo‘yicha maksimal maqbul hajmi",
+        "katta uzilish yoki falokatdan keyin IT xizmatlarini tiklash rejasi va vositalari"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 54,
+      "question": "Bankda qaror qabul qilish jarayonida “subyektga faqat vazifasi uchun zarur minimal huquq berish tamoyili” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Least privilege",
+        "RPO",
+        "Resilience",
+        "Legacy system"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 55,
+      "question": "Xatoni aniqlash topshirig‘i: Network segmentationga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "tarmoqni xavfsizlik va boshqaruv maqsadida alohida segmentlarga ajratish",
+        "HTTP tamoyillariga asoslangan resursga yo‘naltirilgan integratsiya usuli",
+        "yo‘qotilishi mumkin bo‘lgan ma’lumotning vaqt bo‘yicha maksimal maqbul hajmi",
+        "tizim komponentlari hodisalar yuz berishiga javoban ishlaydigan arxitektura"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 56,
+      "question": "Raqamli bank amaliyotida xizmat sifati va mavjudligi bo‘yicha kelishilgan ko‘rsatkichlar to‘plami uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "SLA",
+        "Network segmentation",
+        "Least privilege",
+        "Failover"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 57,
+      "question": "Tahliliy savol: “Resilience” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "tizimning buzilishlarga bardosh berish va tez tiklanish qobiliyati",
+        "API o‘zgarishlarini mavjud integratsiyalarni buzmasdan boshqarish usuli",
+        "tez-tez kerak bo‘ladigan ma’lumotni tezkor xotirada vaqtincha saqlash usuli",
+        "HTTP tamoyillariga asoslangan resursga yo‘naltirilgan integratsiya usuli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 58,
+      "question": "Kasbiy vaziyat: bank mutaxassisi avval yaratilgan, hanuz ishlatilayotgan eski texnologik tizim bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Legacy system",
+        "Least privilege",
+        "Caching",
+        "REST API"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 59,
+      "question": "Tushunchalarni farqlash uchun “API versioning” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "API o‘zgarishlarini mavjud integratsiyalarni buzmasdan boshqarish usuli",
+        "uzilishdan keyin xizmatni tiklash uchun maqsadli maksimal vaqt",
+        "katta uzilish yoki falokatdan keyin IT xizmatlarini tiklash rejasi va vositalari",
+        "tarmoq orqali uzatilayotgan ma’lumotlarni shifrlash"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 60,
+      "question": "Raqamli bank arxitekturasi bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “tezkor yechimlar natijasida kelajakda qo‘shimcha qayta ishlash talab qiladigan texnik majburiyat”?",
+      "options": [
+        "Technical debt",
+        "Failover",
+        "Caching",
+        "RTO"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 61,
+      "question": "Nazariy bilimni tekshirish: “Prudensial nazorat” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "bank barqarorligi, kapitali, likvidligi va risklarini me’yoriy talablar asosida nazorat qilish",
+        "uchinchi tomon xizmatlari va integratsiyalaridan kelib chiqadigan risk",
+        "shubhali yoki noodatiy tranzaksiyalarni qoidalar va analitika asosida kuzatish",
+        "moliyaviy xizmat iste’molchilarining huquq va manfaatlarini himoya qilish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 62,
+      "question": "Bank xodimi “bank faoliyatining qonun, me’yor va ichki siyosatlarga muvofiqligini ta’minlash” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Compliance",
+        "Outsourcing risk",
+        "KYC",
+        "AML"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 63,
+      "question": "Raqamli banklarni tartibga solish va xavfsizligi doirasida quyidagi masala ko‘rib chiqilmoqda: “KYC” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "mijoz shaxsini aniqlash va tekshirish jarayoni",
+        "regulyator talab qiladigan hisobotlarni belgilangan format va muddatda taqdim etish",
+        "muhim xizmatlarni buzilishlar sharoitida ham davom ettirish va tiklash qobiliyati",
+        "ma’lumotlarni muayyan yurisdiksiya hududida saqlash yoki qayta ishlash talabi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 64,
+      "question": "Amaliy vaziyatda mutaxassis mijozni masofadan elektron vositalar orqali identifikatsiya va verifikatsiya qilishni to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "e-KYC",
+        "Outsourcing risk",
+        "Sanctions screening",
+        "Consumer protection"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 65,
+      "question": "Quyidagi variantlarni taqqoslang. “AML” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "jinoiy daromadlarni legallashtirishga qarshi choralar tizimi",
+        "kritik jarayonda vakolatlarni bir nechta shaxs yoki rol o‘rtasida ajratish",
+        "ma’lumotlarni muayyan yurisdiksiya hududida saqlash yoki qayta ishlash talabi",
+        "tashqi provayderga topshirilgan faoliyatdan kelib chiqadigan operatsion va nazorat riski"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 66,
+      "question": "Bankda qaror qabul qilish jarayonida “terrorizmni moliyalashtirishga qarshi choralar tizimi” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "CFT",
+        "SupTech",
+        "Transaction monitoring",
+        "Risk-based approach"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 67,
+      "question": "Transaction monitoringga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "shubhali yoki noodatiy tranzaksiyalarni qoidalar va analitika asosida kuzatish",
+        "uchinchi tomon xizmatlari va integratsiyalaridan kelib chiqadigan risk",
+        "moliyaviy xizmat iste’molchilarining huquq va manfaatlarini himoya qilish",
+        "ma’lumotlarni muayyan yurisdiksiya hududida saqlash yoki qayta ishlash talabi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 68,
+      "question": "Raqamli bank amaliyotida mijoz va operatsiyalarni sanksiya ro‘yxatlari bilan tekshirish uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Sanctions screening",
+        "Compliance",
+        "Third-party risk",
+        "Risk-based approach"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 69,
+      "question": "Tahliliy savol: “PEP” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "siyosiy jihatdan nufuzli shaxs toifasi",
+        "ma’lumotlarni muayyan yurisdiksiya hududida saqlash yoki qayta ishlash talabi",
+        "uchinchi tomon xizmatlari va integratsiyalaridan kelib chiqadigan risk",
+        "mijoz shaxsini aniqlash va tekshirish jarayoni"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 70,
+      "question": "Kasbiy vaziyat: bank mutaxassisi nazorat intensivligini aniqlangan risk darajasiga moslashtirish yondashuvi bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Risk-based approach",
+        "e-KYC",
+        "Regulatory reporting",
+        "Segregation of duties"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 71,
+      "question": "Tushunchalarni farqlash uchun “Regulatory reporting” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "regulyator talab qiladigan hisobotlarni belgilangan format va muddatda taqdim etish",
+        "nazorat intensivligini aniqlangan risk darajasiga moslashtirish yondashuvi",
+        "moliyaviy xizmat iste’molchilarining huquq va manfaatlarini himoya qilish",
+        "tashqi provayderga topshirilgan faoliyatdan kelib chiqadigan operatsion va nazorat riski"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 72,
+      "question": "Raqamli banklarni tartibga solish va xavfsizligi bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “moliyaviy xizmat iste’molchilarining huquq va manfaatlarini himoya qilish”?",
+      "options": [
+        "Consumer protection",
+        "CFT",
+        "Outsourcing risk",
+        "Risk-based approach"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 73,
+      "question": "Nazariy bilimni tekshirish: “Data localization” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "ma’lumotlarni muayyan yurisdiksiya hududida saqlash yoki qayta ishlash talabi",
+        "nazorat intensivligini aniqlangan risk darajasiga moslashtirish yondashuvi",
+        "regulyator va nazorat organlarining nazorat jarayonlarini texnologiyalar yordamida kuchaytirishi",
+        "shubhali yoki noodatiy tranzaksiyalarni qoidalar va analitika asosida kuzatish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 74,
+      "question": "Bank xodimi “tashqi provayderga topshirilgan faoliyatdan kelib chiqadigan operatsion va nazorat riski” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Outsourcing risk",
+        "Operational resilience",
+        "Regulatory sandbox",
+        "SupTech"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 75,
+      "question": "Raqamli banklarni tartibga solish va xavfsizligi doirasida quyidagi masala ko‘rib chiqilmoqda: “Third-party risk” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "uchinchi tomon xizmatlari va integratsiyalaridan kelib chiqadigan risk",
+        "mijoz shaxsini aniqlash va tekshirish jarayoni",
+        "terrorizmni moliyalashtirishga qarshi choralar tizimi",
+        "nazorat intensivligini aniqlangan risk darajasiga moslashtirish yondashuvi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 76,
+      "question": "Amaliy vaziyatda mutaxassis muhim xizmatlarni buzilishlar sharoitida ham davom ettirish va tiklash qobiliyatini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Operational resilience",
+        "Transaction monitoring",
+        "Risk-based approach",
+        "Sanctions screening"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 77,
+      "question": "Quyidagi variantlarni taqqoslang. “Audit trail” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "tizimdagi harakat va o‘zgarishlarning tekshiriladigan tarixiy yozuvi",
+        "mijoz shaxsini aniqlash va tekshirish jarayoni",
+        "mijoz va operatsiyalarni sanksiya ro‘yxatlari bilan tekshirish",
+        "muhim xizmatlarni buzilishlar sharoitida ham davom ettirish va tiklash qobiliyati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 78,
+      "question": "Bankda qaror qabul qilish jarayonida “kritik jarayonda vakolatlarni bir nechta shaxs yoki rol o‘rtasida ajratish” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Segregation of duties",
+        "SupTech",
+        "Data localization",
+        "Operational resilience"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 79,
+      "question": "Regulatory sandboxga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "innovatsion moliyaviy yechimlarni cheklangan va nazorat qilinadigan muhitda sinash mexanizmi",
+        "mijozni masofadan elektron vositalar orqali identifikatsiya va verifikatsiya qilish",
+        "mijoz va operatsiyalarni sanksiya ro‘yxatlari bilan tekshirish",
+        "tashqi provayderga topshirilgan faoliyatdan kelib chiqadigan operatsion va nazorat riski"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 80,
+      "question": "Raqamli bank amaliyotida regulyator va nazorat organlarining nazorat jarayonlarini texnologiyalar yordamida kuchaytirishi uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "SupTech",
+        "Sanctions screening",
+        "Segregation of duties",
+        "Compliance"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 81,
+      "question": "Tahliliy savol: “Phishing” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "foydalanuvchini aldab maxfiy ma’lumot yoki credential olishga qaratilgan ijtimoiy muhandislik hujumi",
+        "boshqa manbalardan sizib chiqqan login-parollarni avtomatik sinab ko‘rish hujumi",
+        "xavfsizlik talablarini tizim dizaynining dastlabki bosqichidan kiritish tamoyili",
+        "kiberhodisani aniqlash, cheklash, bartaraf etish va tiklash jarayoni"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 82,
+      "question": "Kasbiy vaziyat: bank mutaxassisi tizimga zarar yetkazish yoki ruxsatsiz harakat uchun yaratilgan zararli dastur bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Malware",
+        "Business Continuity",
+        "SIEM",
+        "Credential stuffing"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 83,
+      "question": "Tushunchalarni farqlash uchun “Ransomware” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "ma’lumot yoki tizimni bloklab, tiklash evaziga to‘lov talab qiluvchi zararli dastur",
+        "dasturiy zaifliklarni tuzatish uchun yangilanishlarni boshqarish jarayoni",
+        "tizim yoki jarayondagi hujumchi foydalanishi mumkin bo‘lgan zaiflik",
+        "xavfsizlik talablarini tizim dizaynining dastlabki bosqichidan kiritish tamoyili"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 84,
+      "question": "Raqamli banklarni tartibga solish va xavfsizligi bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “ko‘p manbadan ortiqcha trafik yuborib xizmatni ishlamay qolishga olib keluvchi hujum”?",
+      "options": [
+        "DDoS",
+        "Credential stuffing",
+        "Patch management",
+        "Ransomware"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 85,
+      "question": "Nazariy bilimni tekshirish: “MFA” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "foydalanuvchini ikki yoki undan ortiq mustaqil autentifikatsiya omili bilan tekshirish",
+        "ma’lumot yoki tizimni bloklab, tiklash evaziga to‘lov talab qiluvchi zararli dastur",
+        "kiberhodisani aniqlash, cheklash, bartaraf etish va tiklash jarayoni",
+        "parol, yangilanish, qurilma va xabardorlik bo‘yicha muntazam bazaviy xavfsizlik amaliyotlari"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 86,
+      "question": "Bank xodimi “har bir foydalanuvchi, qurilma va so‘rovni doimiy tekshirishga asoslangan xavfsizlik modeli” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Zero Trust",
+        "SOC",
+        "MFA",
+        "HSM"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 87,
+      "question": "Raqamli banklarni tartibga solish va xavfsizligi doirasida quyidagi masala ko‘rib chiqilmoqda: “SIEM” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "xavfsizlik loglarini markazlashtirib yig‘ish, tahlil qilish va hodisalarni aniqlash tizimi",
+        "uzilish sharoitida muhim biznes jarayonlarini davom ettirishni rejalashtirish",
+        "boshqa manbalardan sizib chiqqan login-parollarni avtomatik sinab ko‘rish hujumi",
+        "kiberhodisani aniqlash, cheklash, bartaraf etish va tiklash jarayoni"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 88,
+      "question": "Amaliy vaziyatda mutaxassis kiberxavfsizlik hodisalarini doimiy kuzatish va ularga javob beruvchi markazni to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "SOC",
+        "Phishing",
+        "TLS",
+        "HSM"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 89,
+      "question": "Quyidagi variantlarni taqqoslang. “Vulnerability” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "tizim yoki jarayondagi hujumchi foydalanishi mumkin bo‘lgan zaiflik",
+        "zaifliklarni aniqlash uchun ruxsatli amaliy hujum sinovi",
+        "sezgir rekvizitni o‘zi mustaqil qiymatga ega bo‘lmagan token bilan almashtirish",
+        "kriptografik kalitlarni xavfsiz yaratish, saqlash va ishlatish uchun maxsus qurilma"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 90,
+      "question": "Bankda qaror qabul qilish jarayonida “dasturiy zaifliklarni tuzatish uchun yangilanishlarni boshqarish jarayoni” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Patch management",
+        "Vulnerability",
+        "Social engineering",
+        "SOC"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 91,
+      "question": "Penetration testingga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "zaifliklarni aniqlash uchun ruxsatli amaliy hujum sinovi",
+        "parol, yangilanish, qurilma va xabardorlik bo‘yicha muntazam bazaviy xavfsizlik amaliyotlari",
+        "kriptografik kalitlarni xavfsiz yaratish, saqlash va ishlatish uchun maxsus qurilma",
+        "kiberhodisani aniqlash, cheklash, bartaraf etish va tiklash jarayoni"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 92,
+      "question": "Raqamli bank amaliyotida kiberhodisani aniqlash, cheklash, bartaraf etish va tiklash jarayoni uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Incident response",
+        "HSM",
+        "Phishing",
+        "Business Continuity"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 93,
+      "question": "Tahliliy savol: “Tokenization” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "sezgir rekvizitni o‘zi mustaqil qiymatga ega bo‘lmagan token bilan almashtirish",
+        "har bir foydalanuvchi, qurilma va so‘rovni doimiy tekshirishga asoslangan xavfsizlik modeli",
+        "boshqa manbalardan sizib chiqqan login-parollarni avtomatik sinab ko‘rish hujumi",
+        "foydalanuvchini ikki yoki undan ortiq mustaqil autentifikatsiya omili bilan tekshirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 94,
+      "question": "Kasbiy vaziyat: bank mutaxassisi kriptografik kalitlarni xavfsiz yaratish, saqlash va ishlatish uchun maxsus qurilma bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "HSM",
+        "Penetration testing",
+        "SIEM",
+        "Credential stuffing"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 95,
+      "question": "Tushunchalarni farqlash uchun “TLS” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "tarmoq orqali uzatilayotgan ma’lumotlarni himoyalovchi kriptografik protokol",
+        "parol, yangilanish, qurilma va xabardorlik bo‘yicha muntazam bazaviy xavfsizlik amaliyotlari",
+        "kriptografik kalitlarni xavfsiz yaratish, saqlash va ishlatish uchun maxsus qurilma",
+        "tizim yoki jarayondagi hujumchi foydalanishi mumkin bo‘lgan zaiflik"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 96,
+      "question": "Raqamli banklarni tartibga solish va xavfsizligi bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “boshqa manbalardan sizib chiqqan login-parollarni avtomatik sinab ko‘rish hujumi”?",
+      "options": [
+        "Credential stuffing",
+        "Business Continuity",
+        "Incident response",
+        "Malware"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 97,
+      "question": "Nazariy bilimni tekshirish: “Social engineering” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "inson omilidan foydalanib maxfiy ma’lumot yoki kirish huquqini olish usullari",
+        "kiberxavfsizlik hodisalarini doimiy kuzatish va ularga javob beruvchi markaz",
+        "tizimga zarar yetkazish yoki ruxsatsiz harakat uchun yaratilgan zararli dastur",
+        "foydalanuvchini aldab maxfiy ma’lumot yoki credential olishga qaratilgan ijtimoiy muhandislik hujumi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 98,
+      "question": "Bank xodimi “xavfsizlik talablarini tizim dizaynining dastlabki bosqichidan kiritish tamoyili” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Security by Design",
+        "MFA",
+        "Credential stuffing",
+        "SOC"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 99,
+      "question": "Raqamli banklarni tartibga solish va xavfsizligi doirasida quyidagi masala ko‘rib chiqilmoqda: “Business Continuity” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "uzilish sharoitida muhim biznes jarayonlarini davom ettirishni rejalashtirish",
+        "tarmoq orqali uzatilayotgan ma’lumotlarni himoyalovchi kriptografik protokol",
+        "kiberhodisani aniqlash, cheklash, bartaraf etish va tiklash jarayoni",
+        "tizim yoki jarayondagi hujumchi foydalanishi mumkin bo‘lgan zaiflik"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 100,
+      "question": "Amaliy vaziyatda mutaxassis parol, yangilanish, qurilma va xabardorlik bo‘yicha muntazam bazaviy xavfsizlik amaliyotlarini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Cyber hygiene",
+        "DDoS",
+        "Patch management",
+        "Zero Trust"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 101,
+      "question": "Quyidagi variantlarni taqqoslang. “RegTech” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "compliance va regulyativ jarayonlarni texnologiya yordamida avtomatlashtirish",
+        "faqat aniq maqsad uchun zarur bo‘lgan ma’lumotni yig‘ish va ishlatish",
+        "ma’lumotlarni qancha muddat saqlashni belgilovchi siyosat",
+        "AI qarori yoki tavsiyasining asosiy omillarini tushuntirish imkoniyati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 102,
+      "question": "Bankda qaror qabul qilish jarayonida “nazorat organlarining ma’lumot yig‘ish va tahlilini texnologiya yordamida takomillashtirish” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "SupTech",
+        "Purpose limitation",
+        "Privacy by Design",
+        "Digital ethics"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 103,
+      "question": "Privacy by Designga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "maxfiylikni mahsulot va tizim dizaynining boshidan integratsiya qilish tamoyili",
+        "foydalanuvchini o‘zi istamagan qarorga yo‘naltiruvchi manipulyativ interfeys usuli",
+        "AI tizimlari uchun etik siyosat, rol, nazorat va monitoring mexanizmlari",
+        "faqat aniq maqsad uchun zarur bo‘lgan ma’lumotni yig‘ish va ishlatish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 104,
+      "question": "Raqamli bank amaliyotida faqat aniq maqsad uchun zarur bo‘lgan ma’lumotni yig‘ish va ishlatish uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Data minimization",
+        "Pseudonymization",
+        "Purpose limitation",
+        "Digital ethics"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 105,
+      "question": "Tahliliy savol: “Purpose limitation” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "ma’lumotdan oldindan belgilangan va qonuniy maqsad doirasida foydalanish tamoyili",
+        "shaxsni qo‘shimcha ma’lumotsiz bevosita aniqlashni qiyinlashtirish uchun identifikatorlarni almashtirish",
+        "algoritmik qarorlarda asossiz diskriminatsiyani kamaytirish tamoyili",
+        "AI tizimlari uchun etik siyosat, rol, nazorat va monitoring mexanizmlari"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 106,
+      "question": "Kasbiy vaziyat: bank mutaxassisi mijoz roziligini olish, qayd etish, yangilash va qaytarib olishni boshqarish bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Consent management",
+        "Pseudonymization",
+        "Auditability",
+        "Human oversight"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 107,
+      "question": "Tushunchalarni farqlash uchun “Algorithmic fairness” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "algoritmik qarorlarda asossiz diskriminatsiyani kamaytirish tamoyili",
+        "avtomatik qarorlar ustidan inson nazorati va aralashuvi imkoniyati",
+        "qaror va jarayonlarni keyinchalik tekshirish va izini kuzatish imkoniyati",
+        "model natijalarida ma’lum guruhlar foydasiga yoki zarariga tizimli og‘ish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 108,
+      "question": "Raqamli bank ishida tartibga soluvchi va axloqiy jihatlar bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “AI qarori yoki tavsiyasining asosiy omillarini tushuntirish imkoniyati”?",
+      "options": [
+        "Explainable AI",
+        "RegTech",
+        "Dark pattern",
+        "Accountability"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 109,
+      "question": "Nazariy bilimni tekshirish: “Model bias” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "model natijalarida ma’lum guruhlar foydasiga yoki zarariga tizimli og‘ish",
+        "algoritmik qarorlarda asossiz diskriminatsiyani kamaytirish tamoyili",
+        "raqamli texnologiyalarni adolatli, mas’uliyatli va inson manfaatini hisobga olgan holda qo‘llash tamoyillari",
+        "avtomatik qarorlar ustidan inson nazorati va aralashuvi imkoniyati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 110,
+      "question": "Bank xodimi “avtomatik qarorlar ustidan inson nazorati va aralashuvi imkoniyati” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Human oversight",
+        "Ethical AI governance",
+        "Customer trust",
+        "RegTech"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 111,
+      "question": "Raqamli bank ishida tartibga soluvchi va axloqiy jihatlar doirasida quyidagi masala ko‘rib chiqilmoqda: “Transparency” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "xizmat shartlari, ma’lumotdan foydalanish va qaror jarayonlari haqida tushunarli axborot berish",
+        "shaxsni qo‘shimcha ma’lumotsiz bevosita aniqlashni qiyinlashtirish uchun identifikatorlarni almashtirish",
+        "qaror va natijalar uchun aniq javobgarlikni belgilash tamoyili",
+        "AI qarori yoki tavsiyasining asosiy omillarini tushuntirish imkoniyati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 112,
+      "question": "Amaliy vaziyatda mutaxassis foydalanuvchini o‘zi istamagan qarorga yo‘naltiruvchi manipulyativ interfeys usulini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Dark pattern",
+        "RegTech",
+        "Auditability",
+        "Privacy by Design"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 113,
+      "question": "Quyidagi variantlarni taqqoslang. “Digital ethics” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "raqamli texnologiyalarni adolatli, mas’uliyatli va inson manfaatini hisobga olgan holda qo‘llash tamoyillari",
+        "AI qarori yoki tavsiyasining asosiy omillarini tushuntirish imkoniyati",
+        "avtomatik qarorlar ustidan inson nazorati va aralashuvi imkoniyati",
+        "foydalanuvchini o‘zi istamagan qarorga yo‘naltiruvchi manipulyativ interfeys usuli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 114,
+      "question": "Bankda qaror qabul qilish jarayonida “ma’lumotlarni qancha muddat saqlashni belgilovchi siyosat” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Data retention",
+        "Pseudonymization",
+        "Customer trust",
+        "Transparency"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 115,
+      "question": "Pseudonymizationga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "shaxsni qo‘shimcha ma’lumotsiz bevosita aniqlashni qiyinlashtirish uchun identifikatorlarni almashtirish",
+        "himoyalangan ma’lumotning ruxsatsiz oshkor bo‘lishi yoki qo‘lga kiritilishi",
+        "model natijalarida ma’lum guruhlar foydasiga yoki zarariga tizimli og‘ish",
+        "avtomatik qarorlar ustidan inson nazorati va aralashuvi imkoniyati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 116,
+      "question": "Raqamli bank amaliyotida qaror va jarayonlarni keyinchalik tekshirish va izini kuzatish imkoniyati uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Auditability",
+        "Consent management",
+        "Transparency",
+        "Data minimization"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 117,
+      "question": "Tahliliy savol: “Accountability” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "qaror va natijalar uchun aniq javobgarlikni belgilash tamoyili",
+        "avtomatik qarorlar ustidan inson nazorati va aralashuvi imkoniyati",
+        "AI tizimlari uchun etik siyosat, rol, nazorat va monitoring mexanizmlari",
+        "model natijalarida ma’lum guruhlar foydasiga yoki zarariga tizimli og‘ish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 118,
+      "question": "Kasbiy vaziyat: bank mutaxassisi AI tizimlari uchun etik siyosat, rol, nazorat va monitoring mexanizmlari bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Ethical AI governance",
+        "Dark pattern",
+        "Explainable AI",
+        "Consent management"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 119,
+      "question": "Tushunchalarni farqlash uchun “Customer trust” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "mijozning bank xizmatlari xavfsiz, adolatli va ishonchli ekaniga bo‘lgan ishonchi",
+        "nazorat organlarining ma’lumot yig‘ish va tahlilini texnologiya yordamida takomillashtirish",
+        "model natijalarida ma’lum guruhlar foydasiga yoki zarariga tizimli og‘ish",
+        "AI tizimlari uchun etik siyosat, rol, nazorat va monitoring mexanizmlari"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 120,
+      "question": "Raqamli bank ishida tartibga soluvchi va axloqiy jihatlar bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “himoyalangan ma’lumotning ruxsatsiz oshkor bo‘lishi yoki qo‘lga kiritilishi”?",
+      "options": [
+        "Data breach",
+        "Auditability",
+        "Data minimization",
+        "RegTech"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 121,
+      "question": "Nazariy bilimni tekshirish: “IoT” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "internetga ulangan jismoniy qurilmalar va sensorlarning ma’lumot almashish ekotizimi",
+        "tarmoq orqali ma’lumot almashuvchi va raqamli xizmatlar bilan integratsiyalashgan avtomobil",
+        "qurilma ishga tushganda faqat ishonchli imzolangan dastur yuklanishini tekshirish mexanizmi",
+        "qurilma holati va ishlashi haqidagi ma’lumotlarni masofadan uzatish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 122,
+      "question": "Bank xodimi “fizik muhit yoki qurilma holati haqidagi signalni o‘lchov ma’lumotiga aylantiruvchi element” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Sensor",
+        "IoT gateway",
+        "IoT lifecycle",
+        "Wearable banking"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 123,
+      "question": "Buyumlar interneti (IoT) va moliya doirasida quyidagi masala ko‘rib chiqilmoqda: “Edge computing” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "ma’lumotni markaziy bulutdan oldin qurilmaga yaqin joyda qayta ishlash",
+        "moliyaviy xizmatni ulangan qurilma yoki IoT platformasi ichiga integratsiya qilish",
+        "IoT qurilmasini ishonchli tanib olish uchun berilgan kriptografik yoki mantiqiy identifikatsiya",
+        "internetga ulangan qurilma kontekstida boshlanadigan yoki bajariladigan to‘lov"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 124,
+      "question": "Amaliy vaziyatda mutaxassis qurilmalar va tashqi tarmoq yoki platforma o‘rtasida aloqa tashkil etuvchi vositani to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "IoT gateway",
+        "IoT segmentation",
+        "Smart home",
+        "Device takeover"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 125,
+      "question": "Quyidagi variantlarni taqqoslang. “Wearable banking” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "aqlli soat yoki boshqa taqiladigan qurilma orqali bank funksiyalaridan foydalanish",
+        "hujumchining IoT qurilmasi ustidan ruxsatsiz nazoratni egallashi",
+        "moliyaviy xizmatni ulangan qurilma yoki IoT platformasi ichiga integratsiya qilish",
+        "IoT qurilmasini ishonchli tanib olish uchun berilgan kriptografik yoki mantiqiy identifikatsiya"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 126,
+      "question": "Bankda qaror qabul qilish jarayonida “internetga ulangan qurilma kontekstida boshlanadigan yoki bajariladigan to‘lov” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Connected payment",
+        "Embedded finance in IoT",
+        "Predictive maintenance",
+        "Telematics"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 127,
+      "question": "Connected carga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "tarmoq orqali ma’lumot almashuvchi va raqamli xizmatlar bilan integratsiyalashgan avtomobil",
+        "ma’lumotni markaziy bulutdan oldin qurilmaga yaqin joyda qayta ishlash",
+        "internetga ulangan qurilma kontekstida boshlanadigan yoki bajariladigan to‘lov",
+        "IoT qurilmalarini tarmoqning boshqa qismlaridan mantiqiy ajratish xavfsizlik amaliyoti"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 128,
+      "question": "Raqamli bank amaliyotida transport vositasining joylashuvi va foydalanish ko‘rsatkichlarini masofadan yig‘ish texnologiyasi uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Telematics",
+        "Device identity",
+        "IoT privacy",
+        "Data telemetry"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 129,
+      "question": "Tahliliy savol: “Smart home” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "tarmoqqa ulangan va avtomatlashtiriladigan uy qurilmalari ekotizimi",
+        "ma’lumotni markaziy bulutdan oldin qurilmaga yaqin joyda qayta ishlash",
+        "IoT qurilmasini ishonchli tanib olish uchun berilgan kriptografik yoki mantiqiy identifikatsiya",
+        "qurilma holati va ishlashi haqidagi ma’lumotlarni masofadan uzatish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 130,
+      "question": "Kasbiy vaziyat: bank mutaxassisi sensor ma’lumotlari asosida nosozlikni oldindan prognozlab texnik xizmatni rejalashtirish bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Predictive maintenance",
+        "Telematics",
+        "Device takeover",
+        "IoT gateway"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 131,
+      "question": "Tushunchalarni farqlash uchun “Device identity” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "IoT qurilmasini ishonchli tanib olish uchun berilgan kriptografik yoki mantiqiy identifikatsiya",
+        "ma’lumotni markaziy bulutdan oldin qurilmaga yaqin joyda qayta ishlash",
+        "fizik muhit yoki qurilma holati haqidagi signalni o‘lchov ma’lumotiga aylantiruvchi element",
+        "internetga ulangan qurilma kontekstida boshlanadigan yoki bajariladigan to‘lov"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 132,
+      "question": "Buyumlar interneti (IoT) va moliya bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “qurilma ishga tushganda faqat ishonchli imzolangan dastur yuklanishini tekshirish mexanizmi”?",
+      "options": [
+        "Secure boot",
+        "Data telemetry",
+        "IoT gateway",
+        "Embedded finance in IoT"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 133,
+      "question": "Nazariy bilimni tekshirish: “Firmware” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "qurilmaning apparat funksiyalarini boshqaruvchi o‘rnatilgan dasturiy ta’minot",
+        "qurilma, firmware yoki provayder zanjiridagi zaifliklardan kelib chiqadigan risk",
+        "qurilma yig‘adigan joylashuv, odat va boshqa shaxsiy ma’lumotlarni himoya qilish masalalari",
+        "tarmoqqa ulangan va avtomatlashtiriladigan uy qurilmalari ekotizimi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 134,
+      "question": "Bank xodimi “qurilmani ro‘yxatdan o‘tkazishdan ekspluatatsiya, yangilash va xavfsiz chiqarishgacha bo‘lgan davr” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "IoT lifecycle",
+        "Device identity",
+        "Smart home",
+        "Device takeover"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 135,
+      "question": "Buyumlar interneti (IoT) va moliya doirasida quyidagi masala ko‘rib chiqilmoqda: “Device takeover” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "hujumchining IoT qurilmasi ustidan ruxsatsiz nazoratni egallashi",
+        "tarmoqqa ulangan va avtomatlashtiriladigan uy qurilmalari ekotizimi",
+        "internetga ulangan jismoniy qurilmalar va sensorlarning ma’lumot almashish ekotizimi",
+        "moliyaviy xizmatni ulangan qurilma yoki IoT platformasi ichiga integratsiya qilish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 136,
+      "question": "Amaliy vaziyatda mutaxassis qurilma holati va ishlashi haqidagi ma’lumotlarni masofadan uzatishni to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Data telemetry",
+        "IoT supply-chain risk",
+        "Smart home",
+        "Device takeover"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 137,
+      "question": "Quyidagi variantlarni taqqoslang. “IoT privacy” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "qurilma yig‘adigan joylashuv, odat va boshqa shaxsiy ma’lumotlarni himoya qilish masalalari",
+        "qurilma holati va ishlashi haqidagi ma’lumotlarni masofadan uzatish",
+        "ma’lumotni markaziy bulutdan oldin qurilmaga yaqin joyda qayta ishlash",
+        "moliyaviy xizmatni ulangan qurilma yoki IoT platformasi ichiga integratsiya qilish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 138,
+      "question": "Bankda qaror qabul qilish jarayonida “qurilma, firmware yoki provayder zanjiridagi zaifliklardan kelib chiqadigan risk” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "IoT supply-chain risk",
+        "Device identity",
+        "IoT gateway",
+        "Connected payment"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 139,
+      "question": "IoT segmentationga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "IoT qurilmalarini tarmoqning boshqa qismlaridan mantiqiy ajratish xavfsizlik amaliyoti",
+        "fizik muhit yoki qurilma holati haqidagi signalni o‘lchov ma’lumotiga aylantiruvchi element",
+        "qurilmaning apparat funksiyalarini boshqaruvchi o‘rnatilgan dasturiy ta’minot",
+        "sensor ma’lumotlari asosida nosozlikni oldindan prognozlab texnik xizmatni rejalashtirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 140,
+      "question": "Raqamli bank amaliyotida moliyaviy xizmatni ulangan qurilma yoki IoT platformasi ichiga integratsiya qilish uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Embedded finance in IoT",
+        "Device identity",
+        "Smart home",
+        "IoT gateway"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 141,
+      "question": "Tahliliy savol: “Customer-centricity” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "bank strategiyasi va jarayonlarini mijoz ehtiyoji va qiymati atrofida tashkil etish",
+        "kanallarni yagona va uzluksiz mijoz tajribasiga integratsiyalash",
+        "mijozga budjet, xarajat va moliyaviy maqsadlarni boshqarishga yordam beruvchi personal finance funksiyalari",
+        "mijozning muayyan xizmat yoki tajribadan qoniqish darajasini o‘lchovchi ko‘rsatkich"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 142,
+      "question": "Kasbiy vaziyat: bank mutaxassisi mijozning bank bilan barcha aloqa nuqtalaridagi umumiy tajribasi bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "CX",
+        "Personalization",
+        "Voice of Customer",
+        "PFM"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 143,
+      "question": "Tushunchalarni farqlash uchun “Personalization” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "xizmat va kommunikatsiyani individual mijoz ehtiyoji va kontekstiga moslashtirish",
+        "mijozga budjet, xarajat va moliyaviy maqsadlarni boshqarishga yordam beruvchi personal finance funksiyalari",
+        "mijoz fikri va feedbackini tizimli yig‘ish hamda tahlil qilish yondashuvi",
+        "mijozning ayni kontekstida eng maqbul keyingi harakat yoki taklifni tanlash"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 144,
+      "question": "Mijozga yo‘naltirilganlik va foydalanuvchi tajribasi bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “mijozlarni o‘xshash xususiyat, ehtiyoj yoki xatti-harakat bo‘yicha guruhlarga ajratish”?",
+      "options": [
+        "Segmentation",
+        "Next Best Action",
+        "Customer-centricity",
+        "CDP"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 145,
+      "question": "Nazariy bilimni tekshirish: “Customer 360” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "turli manbalardagi mijoz ma’lumotlarini yagona izchil profilga birlashtirish",
+        "mijozlarni o‘xshash xususiyat, ehtiyoj yoki xatti-harakat bo‘yicha guruhlarga ajratish",
+        "mijoz bilan munosabat davomida kutiladigan iqtisodiy qiymat bahosi",
+        "mijozga budjet, xarajat va moliyaviy maqsadlarni boshqarishga yordam beruvchi personal finance funksiyalari"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 146,
+      "question": "Bank xodimi “mijoz bilan munosabatlar, savdo va murojaatlarni boshqarish tizimi” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "CRM",
+        "Omnichannel",
+        "NPS",
+        "Identity resolution"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 147,
+      "question": "Mijozga yo‘naltirilganlik va foydalanuvchi tajribasi doirasida quyidagi masala ko‘rib chiqilmoqda: “CDP” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "turli manbalardagi first-party data asosida yagona mijoz profili va auditoriyalarni shakllantiruvchi platforma",
+        "mijozning muayyan xizmat yoki tajribadan qoniqish darajasini o‘lchovchi ko‘rsatkich",
+        "turli manbalardagi mijoz ma’lumotlarini yagona izchil profilga birlashtirish",
+        "mijozga budjet, xarajat va moliyaviy maqsadlarni boshqarishga yordam beruvchi personal finance funksiyalari"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 148,
+      "question": "Amaliy vaziyatda mutaxassis ma’lumotning aniqlik, to‘liqlik, izchillik, dolzarblik va yagonalik darajasini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Data quality",
+        "Personalization",
+        "Identity resolution",
+        "Omnichannel"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 149,
+      "question": "Quyidagi variantlarni taqqoslang. “Data governance” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "ma’lumotlarga egalik, sifat, kirish va foydalanish qoidalarini boshqarish tizimi",
+        "mijozning muayyan xizmat yoki tajribadan qoniqish darajasini o‘lchovchi ko‘rsatkich",
+        "mijozning ayni kontekstida eng maqbul keyingi harakat yoki taklifni tanlash",
+        "bank strategiyasi va jarayonlarini mijoz ehtiyoji va qiymati atrofida tashkil etish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 150,
+      "question": "Bankda qaror qabul qilish jarayonida “turli tizimlardagi yozuvlarni bir mijoz bilan to‘g‘ri bog‘lash jarayoni” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Identity resolution",
+        "CSAT",
+        "Voice of Customer",
+        "Propensity score"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 151,
+      "question": "Next Best Actionga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "mijozning ayni kontekstida eng maqbul keyingi harakat yoki taklifni tanlash",
+        "mijozga budjet, xarajat va moliyaviy maqsadlarni boshqarishga yordam beruvchi personal finance funksiyalari",
+        "turli manbalardagi first-party data asosida yagona mijoz profili va auditoriyalarni shakllantiruvchi platforma",
+        "foydalanuvchiga mos mahsulot yoki kontentni saralovchi algoritmik tizim"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 152,
+      "question": "Raqamli bank amaliyotida foydalanuvchiga mos mahsulot yoki kontentni saralovchi algoritmik tizim uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Recommendation engine",
+        "Data quality",
+        "Omnichannel",
+        "CX"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 153,
+      "question": "Tahliliy savol: “Propensity score” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "mijozning muayyan harakat yoki mahsulotga javob berish ehtimoli bahosi",
+        "mijoz bilan munosabat davomida kutiladigan iqtisodiy qiymat bahosi",
+        "turli manbalardagi mijoz ma’lumotlarini yagona izchil profilga birlashtirish",
+        "mijozning bankdan ketish yoki faolligini keskin kamaytirish ehtimolini prognozlash"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 154,
+      "question": "Kasbiy vaziyat: bank mutaxassisi mijozning bankdan ketish yoki faolligini keskin kamaytirish ehtimolini prognozlash bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Churn prediction",
+        "Segmentation",
+        "Next Best Action",
+        "NPS"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 155,
+      "question": "Tushunchalarni farqlash uchun “Omnichannel” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "kanallarni yagona va uzluksiz mijoz tajribasiga integratsiyalash",
+        "mijozning bankdan ketish yoki faolligini keskin kamaytirish ehtimolini prognozlash",
+        "bank strategiyasi va jarayonlarini mijoz ehtiyoji va qiymati atrofida tashkil etish",
+        "turli manbalardagi mijoz ma’lumotlarini yagona izchil profilga birlashtirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 156,
+      "question": "Mijozga yo‘naltirilganlik va foydalanuvchi tajribasi bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “mijozga budjet, xarajat va moliyaviy maqsadlarni boshqarishga yordam beruvchi personal finance funksiyalari”?",
+      "options": [
+        "PFM",
+        "Propensity score",
+        "Next Best Action",
+        "Data governance"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 157,
+      "question": "Nazariy bilimni tekshirish: “Voice of Customer” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "mijoz fikri va feedbackini tizimli yig‘ish hamda tahlil qilish yondashuvi",
+        "mijozning bank bilan barcha aloqa nuqtalaridagi umumiy tajribasi",
+        "mijozga budjet, xarajat va moliyaviy maqsadlarni boshqarishga yordam beruvchi personal finance funksiyalari",
+        "mijozning ayni kontekstida eng maqbul keyingi harakat yoki taklifni tanlash"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 158,
+      "question": "Bank xodimi “mijozning xizmatni boshqalarga tavsiya qilish ehtimoliga asoslangan ko‘rsatkich” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "NPS",
+        "Personalization",
+        "Churn prediction",
+        "Data quality"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 159,
+      "question": "Mijozga yo‘naltirilganlik va foydalanuvchi tajribasi doirasida quyidagi masala ko‘rib chiqilmoqda: “CSAT” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "mijozning muayyan xizmat yoki tajribadan qoniqish darajasini o‘lchovchi ko‘rsatkich",
+        "turli tizimlardagi yozuvlarni bir mijoz bilan to‘g‘ri bog‘lash jarayoni",
+        "mijoz bilan munosabatlar, savdo va murojaatlarni boshqarish tizimi",
+        "kanallarni yagona va uzluksiz mijoz tajribasiga integratsiyalash"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 160,
+      "question": "Amaliy vaziyatda mutaxassis mijoz bilan munosabat davomida kutiladigan iqtisodiy qiymat bahosini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Customer lifetime value",
+        "CX",
+        "Identity resolution",
+        "Recommendation engine"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 161,
+      "question": "Quyidagi variantlarni taqqoslang. “UX” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "foydalanuvchining mahsulotdan foydalanishdagi umumiy qulaylik, samaradorlik va hissiy tajribasi",
+        "qayta ishlatiladigan UI komponentlari va dizayn standartlari tizimi",
+        "real foydalanuvchilar bilan vazifalarni bajarish orqali interfeys qulayligini tekshirish",
+        "ko‘p bosqichli jarayonda foydalanuvchiga qayerda turganini ko‘rsatuvchi element"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 162,
+      "question": "Bankda qaror qabul qilish jarayonida “raqamli mahsulotning vizual va interaktiv interfeys elementlari majmui” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "UI",
+        "Microcopy",
+        "Usability",
+        "Usability testing"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 163,
+      "question": "Customer Journey Mapga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "mijozning xizmat bilan aloqa bosqichlari, hissiyotlari va pain pointlarini aks ettiruvchi xarita",
+        "ikki variantning aniq metrikaga ta’sirini eksperimental solishtirish",
+        "real foydalanuvchilar bilan vazifalarni bajarish orqali interfeys qulayligini tekshirish",
+        "interfeysning turli ekran o‘lchamlariga moslashish yondashuvi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 164,
+      "question": "Raqamli bank amaliyotida mahsulotdan maqsadli vazifani samarali, oson va qoniqarli bajarish darajasi uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Usability",
+        "Wireframe",
+        "Funnel analysis",
+        "Responsive design"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 165,
+      "question": "Tahliliy savol: “Accessibility” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "turli imkoniyatlarga ega foydalanuvchilar uchun raqamli xizmatdan foydalanish imkoniyati",
+        "foydalanuvchini manipulyativ tarzda istalmagan qarorga undovchi interfeys usuli",
+        "jarayon bosqichlari bo‘yicha foydalanuvchi konversiyasi va chiqib ketishini tahlil qilish",
+        "qayta ishlatiladigan UI komponentlari va dizayn standartlari tizimi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 166,
+      "question": "Kasbiy vaziyat: bank mutaxassisi kontent va funksiyalarni foydalanuvchi tushunadigan mantiqda tashkil etish bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Information Architecture",
+        "Error recovery",
+        "Microcopy",
+        "Prototype"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 167,
+      "question": "Tushunchalarni farqlash uchun “Wireframe” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "interfeysning struktura va element joylashuvini ko‘rsatuvchi soddalashtirilgan maket",
+        "mijozning xizmatdan foydalanish uchun sarflagan subyektiv harakatini o‘lchovchi ko‘rsatkich",
+        "foydalanuvchini manipulyativ tarzda istalmagan qarorga undovchi interfeys usuli",
+        "jarayon bosqichlari bo‘yicha foydalanuvchi konversiyasi va chiqib ketishini tahlil qilish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 168,
+      "question": "Mijozga yo‘naltirilganlik va foydalanuvchi tajribasi bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “foydalanuvchi oqimi va interaksiyani sinash uchun yaratilgan interaktiv model”?",
+      "options": [
+        "Prototype",
+        "UI",
+        "A/B testing",
+        "UX"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 169,
+      "question": "Nazariy bilimni tekshirish: “Usability testing” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "real foydalanuvchilar bilan vazifalarni bajarish orqali interfeys qulayligini tekshirish",
+        "foydalanuvchi oqimi va interaksiyani sinash uchun yaratilgan interaktiv model",
+        "mijozning xizmatdan foydalanish uchun sarflagan subyektiv harakatini o‘lchovchi ko‘rsatkich",
+        "interfeysning struktura va element joylashuvini ko‘rsatuvchi soddalashtirilgan maket"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 170,
+      "question": "Bank xodimi “ikki variantning aniq metrikaga ta’sirini eksperimental solishtirish” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "A/B testing",
+        "Funnel analysis",
+        "UI",
+        "Usability"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 171,
+      "question": "Mijozga yo‘naltirilganlik va foydalanuvchi tajribasi doirasida quyidagi masala ko‘rib chiqilmoqda: “Funnel analysis” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "jarayon bosqichlari bo‘yicha foydalanuvchi konversiyasi va chiqib ketishini tahlil qilish",
+        "turli imkoniyatlarga ega foydalanuvchilar uchun raqamli xizmatdan foydalanish imkoniyati",
+        "mijozning xizmat bilan aloqa bosqichlari, hissiyotlari va pain pointlarini aks ettiruvchi xarita",
+        "ikki variantning aniq metrikaga ta’sirini eksperimental solishtirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 172,
+      "question": "Amaliy vaziyatda mutaxassis foydalanuvchilarning berilgan vazifani muvaffaqiyatli yakunlash ulushini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Task success rate",
+        "Information Architecture",
+        "Wireframe",
+        "Accessibility"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 173,
+      "question": "Quyidagi variantlarni taqqoslang. “CES” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "mijozning xizmatdan foydalanish uchun sarflagan subyektiv harakatini o‘lchovchi ko‘rsatkich",
+        "kontent va funksiyalarni foydalanuvchi tushunadigan mantiqda tashkil etish",
+        "real foydalanuvchilar bilan vazifalarni bajarish orqali interfeys qulayligini tekshirish",
+        "foydalanuvchiga xatodan chiqish va vazifani davom ettirish imkonini beruvchi mexanizm"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 174,
+      "question": "Bankda qaror qabul qilish jarayonida “tugma, label, xato va yordam xabarlaridagi qisqa interfeys matni” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Microcopy",
+        "Customer Journey Map",
+        "Usability",
+        "Responsive design"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 175,
+      "question": "Design Systemga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "qayta ishlatiladigan UI komponentlari va dizayn standartlari tizimi",
+        "mijozning xizmat bilan aloqa bosqichlari, hissiyotlari va pain pointlarini aks ettiruvchi xarita",
+        "foydalanuvchilarning berilgan vazifani muvaffaqiyatli yakunlash ulushi",
+        "ishonch, shaffoflik va xavfsizlik signallarini interfeys dizayniga tizimli kiritish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 176,
+      "question": "Raqamli bank amaliyotida interfeysning turli ekran o‘lchamlariga moslashish yondashuvi uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Responsive design",
+        "Trust by Design",
+        "Usability",
+        "Design System"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 177,
+      "question": "Tahliliy savol: “Error recovery” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "foydalanuvchiga xatodan chiqish va vazifani davom ettirish imkonini beruvchi mexanizm",
+        "mijozning xizmatdan foydalanish uchun sarflagan subyektiv harakatini o‘lchovchi ko‘rsatkich",
+        "foydalanuvchilarning berilgan vazifani muvaffaqiyatli yakunlash ulushi",
+        "foydalanuvchini manipulyativ tarzda istalmagan qarorga undovchi interfeys usuli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 178,
+      "question": "Kasbiy vaziyat: bank mutaxassisi ko‘p bosqichli jarayonda foydalanuvchiga qayerda turganini ko‘rsatuvchi element bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Progress indicator",
+        "Responsive design",
+        "Funnel analysis",
+        "UX"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 179,
+      "question": "Tushunchalarni farqlash uchun “Trust by Design” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "ishonch, shaffoflik va xavfsizlik signallarini interfeys dizayniga tizimli kiritish",
+        "ikki variantning aniq metrikaga ta’sirini eksperimental solishtirish",
+        "tugma, label, xato va yordam xabarlaridagi qisqa interfeys matni",
+        "qayta ishlatiladigan UI komponentlari va dizayn standartlari tizimi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 180,
+      "question": "Mijozga yo‘naltirilganlik va foydalanuvchi tajribasi bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “foydalanuvchini manipulyativ tarzda istalmagan qarorga undovchi interfeys usuli”?",
+      "options": [
+        "Dark pattern",
+        "A/B testing",
+        "Responsive design",
+        "UI"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 181,
+      "question": "Nazariy bilimni tekshirish: “Digital product” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "asosiy qiymati dasturiy yoki raqamli kanal orqali yetkaziladigan mahsulot yoki xizmat",
+        "aniq gipotezani o‘lchanadigan usulda tekshirish",
+        "yechimni cheklangan real muhit va foydalanuvchilar bilan sinash",
+        "build-measure-learn sikli orqali gipotezalarni tez sinash yondashuvi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 182,
+      "question": "Bank xodimi “mijoz muammosi, ehtiyoj va yechim qiymatini tadqiq qilish jarayoni” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Product discovery",
+        "API product",
+        "Lean Startup",
+        "Pivot"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 183,
+      "question": "Raqamli mahsulotlar va innovatsiyalar doirasida quyidagi masala ko‘rib chiqilmoqda: “MVP” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "asosiy gipotezani tekshirish uchun zarur minimal funksiyali mahsulot",
+        "Scrumda aniq maqsadga ega qisqa vaqtli ish iteratsiyasi",
+        "texnologik g‘oyaning amalda ishlashini kichik ko‘lamda tekshirish",
+        "mijoz muammosi, ehtiyoj va yechim qiymatini tadqiq qilish jarayoni"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 184,
+      "question": "Amaliy vaziyatda mutaxassis mahsulotning aniq bozor ehtiyojini barqaror qondirish darajasini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Product-market fit",
+        "Product backlog",
+        "Proof of Concept",
+        "Design Thinking"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 185,
+      "question": "Quyidagi variantlarni taqqoslang. “Design Thinking” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "empatiya, muammoni aniqlash, g‘oya, prototip va testga asoslangan innovatsion yondashuv",
+        "Scrumda aniq maqsadga ega qisqa vaqtli ish iteratsiyasi",
+        "mijoz muammosi, ehtiyoj va yechim qiymatini tadqiq qilish jarayoni",
+        "yechimni cheklangan real muhit va foydalanuvchilar bilan sinash"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 186,
+      "question": "Bankda qaror qabul qilish jarayonida “build-measure-learn sikli orqali gipotezalarni tez sinash yondashuvi” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Lean Startup",
+        "Digital product",
+        "Scrum",
+        "MVP"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 187,
+      "question": "Agilega mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "mahsulotni qisqa iteratsiyalar va muntazam feedback bilan rivojlantirish",
+        "empatiya, muammoni aniqlash, g‘oya, prototip va testga asoslangan innovatsion yondashuv",
+        "asosiy gipotezani tekshirish uchun zarur minimal funksiyali mahsulot",
+        "sprintlar, rollar va backlog asosida ishlaydigan Agile framework"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 188,
+      "question": "Raqamli bank amaliyotida sprintlar, rollar va backlog asosida ishlaydigan Agile framework uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Scrum",
+        "Design Thinking",
+        "Innovation funnel",
+        "Product backlog"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 189,
+      "question": "Tahliliy savol: “Product backlog” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "mahsulot uchun prioritetlangan talab, feature va ishlar ro‘yxati",
+        "Scrumda aniq maqsadga ega qisqa vaqtli ish iteratsiyasi",
+        "empatiya, muammoni aniqlash, g‘oya, prototip va testga asoslangan innovatsion yondashuv",
+        "aniq gipotezani o‘lchanadigan usulda tekshirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 190,
+      "question": "Kasbiy vaziyat: bank mutaxassisi Scrumda aniq maqsadga ega qisqa vaqtli ish iteratsiyasi bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Sprint",
+        "Design Thinking",
+        "Proof of Concept",
+        "Digital product"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 191,
+      "question": "Tushunchalarni farqlash uchun “Product Owner” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "mahsulot qiymatini oshirish va backlogni prioritetlash uchun javobgar rol",
+        "mahsulot uchun prioritetlangan talab, feature va ishlar ro‘yxati",
+        "build-measure-learn sikli orqali gipotezalarni tez sinash yondashuvi",
+        "asosiy qiymati dasturiy yoki raqamli kanal orqali yetkaziladigan mahsulot yoki xizmat"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 192,
+      "question": "Raqamli mahsulotlar va innovatsiyalar bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “ko‘plab g‘oyalardan sinov va saralash orqali istiqbolli yechimlarni tanlash jarayoni”?",
+      "options": [
+        "Innovation funnel",
+        "Time-to-market",
+        "MVP",
+        "Product-market fit"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 193,
+      "question": "Nazariy bilimni tekshirish: “Proof of Concept” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "texnologik g‘oyaning amalda ishlashini kichik ko‘lamda tekshirish",
+        "g‘oyadan mahsulotni bozorga chiqarishgacha ketgan vaqt",
+        "bank xizmatlarini boshqa kompaniya platformasi ichida taqdim etish",
+        "mahsulotning aniq bozor ehtiyojini barqaror qondirish darajasi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 194,
+      "question": "Bank xodimi “yechimni cheklangan real muhit va foydalanuvchilar bilan sinash” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Pilot",
+        "Embedded banking",
+        "Sprint",
+        "Time-to-market"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 195,
+      "question": "Raqamli mahsulotlar va innovatsiyalar doirasida quyidagi masala ko‘rib chiqilmoqda: “API product” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "API ni boshqariladigan, hujjatlashtirilgan va qiymat yaratuvchi mahsulot sifatida taklif etish",
+        "texnologik g‘oyaning amalda ishlashini kichik ko‘lamda tekshirish",
+        "yechimni cheklangan real muhit va foydalanuvchilar bilan sinash",
+        "mahsulotning aniq bozor ehtiyojini barqaror qondirish darajasi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 196,
+      "question": "Amaliy vaziyatda mutaxassis bank xizmatlarini boshqa kompaniya platformasi ichida taqdim etishni to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Embedded banking",
+        "Product Owner",
+        "MVP",
+        "Pivot"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 197,
+      "question": "Quyidagi variantlarni taqqoslang. “Innovation KPI” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "innovatsiya portfelining tezligi, qabul qilinishi yoki qiymatini o‘lchovchi ko‘rsatkich",
+        "mahsulot uchun prioritetlangan talab, feature va ishlar ro‘yxati",
+        "aniq gipotezani o‘lchanadigan usulda tekshirish",
+        "mahsulot qiymatini oshirish va backlogni prioritetlash uchun javobgar rol"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 198,
+      "question": "Bankda qaror qabul qilish jarayonida “g‘oyadan mahsulotni bozorga chiqarishgacha ketgan vaqt” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Time-to-market",
+        "Innovation KPI",
+        "Pilot",
+        "API product"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 199,
+      "question": "Experimentga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "aniq gipotezani o‘lchanadigan usulda tekshirish",
+        "yechimni cheklangan real muhit va foydalanuvchilar bilan sinash",
+        "mahsulotni qisqa iteratsiyalar va muntazam feedback bilan rivojlantirish",
+        "g‘oyadan mahsulotni bozorga chiqarishgacha ketgan vaqt"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 200,
+      "question": "Raqamli bank amaliyotida tajriba natijasiga ko‘ra mahsulot yoki biznes modelining asosiy yo‘nalishini o‘zgartirish uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Pivot",
+        "API product",
+        "Product Owner",
+        "Proof of Concept"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 201,
+      "question": "Tahliliy savol: “Digital strategy” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "raqamli texnologiyalar orqali biznes maqsadlariga erishish yo‘nalishlari va ustuvorliklari",
+        "transformatsiya portfeli bo‘yicha qaror, javobgarlik va nazorat tizimi",
+        "tashabbusning xarajat, foyda, risk va iqtisodiy asosini ko‘rsatuvchi hujjat",
+        "raqamli o‘zgarishning texnologik, operatsion, moliyaviy yoki inson omiliga oid xavflari"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 202,
+      "question": "Kasbiy vaziyat: bank mutaxassisi tashkilotning texnologiya, jarayon, data, madaniyat va boshqaruv bo‘yicha raqamli rivojlanganlik darajasi bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Digital maturity",
+        "Ecosystem strategy",
+        "Legacy modernization",
+        "Process automation"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 203,
+      "question": "Tushunchalarni farqlash uchun “Target Operating Model” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "kelajakdagi jarayonlar, rollar, texnologiyalar va boshqaruvning maqsadli modeli",
+        "maqsad va o‘lchanadigan asosiy natijalar orqali ustuvorliklarni boshqarish usuli",
+        "ma’lumotlarni yig‘ish, boshqarish, tahlil qilish va qiymat yaratishda qo‘llash bo‘yicha strategiya",
+        "bulutli xizmatlardan foydalanish maqsadi, modeli, xavfsizligi va migratsiyasini belgilovchi yondashuv"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 204,
+      "question": "Raqamli transformatsiya strategiyalari bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “eski tizimlarni yangilash, almashtirish yoki zamonaviy arxitekturaga moslashtirish”?",
+      "options": [
+        "Legacy modernization",
+        "Business case",
+        "Cloud strategy",
+        "OKR"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 205,
+      "question": "Nazariy bilimni tekshirish: “Cloud strategy” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "bulutli xizmatlardan foydalanish maqsadi, modeli, xavfsizligi va migratsiyasini belgilovchi yondashuv",
+        "raqamli o‘zgarishning texnologik, operatsion, moliyaviy yoki inson omiliga oid xavflari",
+        "maqsad va o‘lchanadigan asosiy natijalar orqali ustuvorliklarni boshqarish usuli",
+        "xodimni yangi rol yoki faoliyat uchun boshqa ko‘nikmalarga qayta tayyorlash"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 206,
+      "question": "Bank xodimi “ma’lumotlarni yig‘ish, boshqarish, tahlil qilish va qiymat yaratishda qo‘llash bo‘yicha strategiya” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Data strategy",
+        "Digital culture",
+        "Process automation",
+        "Cloud strategy"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 207,
+      "question": "Raqamli transformatsiya strategiyalari doirasida quyidagi masala ko‘rib chiqilmoqda: “Transformation roadmap” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "raqamli o‘zgarish tashabbuslari, muddatlari va bog‘liqliklarini bosqichma-bosqich ko‘rsatuvchi reja",
+        "xodimlarning mavjud rol uchun yangi raqamli ko‘nikmalarini rivojlantirish",
+        "eski tizimlarni yangilash, almashtirish yoki zamonaviy arxitekturaga moslashtirish",
+        "tajriba, hamkorlik, data asosida qaror va uzluksiz o‘rganishni qo‘llab-quvvatlovchi madaniyat"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 208,
+      "question": "Amaliy vaziyatda mutaxassis tashkiliy o‘zgarishni xodimlar va jarayonlarda qabul qilishni boshqarishni to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Change management",
+        "Upskilling",
+        "Digital strategy",
+        "Data strategy"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 209,
+      "question": "Quyidagi variantlarni taqqoslang. “Digital culture” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "tajriba, hamkorlik, data asosida qaror va uzluksiz o‘rganishni qo‘llab-quvvatlovchi madaniyat",
+        "raqamli texnologiyalar orqali biznes maqsadlariga erishish yo‘nalishlari va ustuvorliklari",
+        "transformatsiya portfeli bo‘yicha qaror, javobgarlik va nazorat tizimi",
+        "maqsad va o‘lchanadigan asosiy natijalar orqali ustuvorliklarni boshqarish usuli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 210,
+      "question": "Bankda qaror qabul qilish jarayonida “xodimlarning mavjud rol uchun yangi raqamli ko‘nikmalarini rivojlantirish” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Upskilling",
+        "Cloud strategy",
+        "Digital strategy",
+        "Target Operating Model"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 211,
+      "question": "Xatoni aniqlash topshirig‘i: Reskillingga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "xodimni yangi rol yoki faoliyat uchun boshqa ko‘nikmalarga qayta tayyorlash",
+        "tashabbusning xarajat, foyda, risk va iqtisodiy asosini ko‘rsatuvchi hujjat",
+        "faoliyat natijasini miqdoriy o‘lchash uchun asosiy ko‘rsatkich",
+        "investitsiyadan olingan natijaning sarflangan investitsiyaga nisbati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 212,
+      "question": "Raqamli bank amaliyotida transformatsiya portfeli bo‘yicha qaror, javobgarlik va nazorat tizimi uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Transformation governance",
+        "Reskilling",
+        "Target Operating Model",
+        "Upskilling"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 213,
+      "question": "Tahliliy savol: “OKR” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "maqsad va o‘lchanadigan asosiy natijalar orqali ustuvorliklarni boshqarish usuli",
+        "tashkilotning texnologiya, jarayon, data, madaniyat va boshqaruv bo‘yicha raqamli rivojlanganlik darajasi",
+        "kelajakdagi jarayonlar, rollar, texnologiyalar va boshqaruvning maqsadli modeli",
+        "tajriba, hamkorlik, data asosida qaror va uzluksiz o‘rganishni qo‘llab-quvvatlovchi madaniyat"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 214,
+      "question": "Kasbiy vaziyat: bank mutaxassisi faoliyat natijasini miqdoriy o‘lchash uchun asosiy ko‘rsatkich bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "KPI",
+        "ROI",
+        "Process automation",
+        "Business case"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 215,
+      "question": "Tushunchalarni farqlash uchun “Business case” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "tashabbusning xarajat, foyda, risk va iqtisodiy asosini ko‘rsatuvchi hujjat",
+        "transformatsiya portfeli bo‘yicha qaror, javobgarlik va nazorat tizimi",
+        "faoliyat natijasini miqdoriy o‘lchash uchun asosiy ko‘rsatkich",
+        "eski tizimlarni yangilash, almashtirish yoki zamonaviy arxitekturaga moslashtirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 216,
+      "question": "Raqamli transformatsiya strategiyalari bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “investitsiyadan olingan natijaning sarflangan investitsiyaga nisbati”?",
+      "options": [
+        "ROI",
+        "Digital maturity",
+        "RPA",
+        "Upskilling"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 217,
+      "question": "Nazariy bilimni tekshirish: “Process automation” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "takroriy biznes jarayonlarini texnologiya orqali avtomatik bajarish",
+        "xodimlarning mavjud rol uchun yangi raqamli ko‘nikmalarini rivojlantirish",
+        "raqamli texnologiyalar orqali biznes maqsadlariga erishish yo‘nalishlari va ustuvorliklari",
+        "raqamli o‘zgarish tashabbuslari, muddatlari va bog‘liqliklarini bosqichma-bosqich ko‘rsatuvchi reja"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 218,
+      "question": "Bank xodimi “qoidaga asoslangan takroriy kompyuter amallarini dasturiy robotlar bilan avtomatlashtirish” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "RPA",
+        "Legacy modernization",
+        "Reskilling",
+        "Upskilling"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 219,
+      "question": "Raqamli transformatsiya strategiyalari doirasida quyidagi masala ko‘rib chiqilmoqda: “Ecosystem strategy” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "hamkorlar va platformalar bilan birgalikda qiymat yaratish strategiyasi",
+        "ma’lumotlarni yig‘ish, boshqarish, tahlil qilish va qiymat yaratishda qo‘llash bo‘yicha strategiya",
+        "maqsad va o‘lchanadigan asosiy natijalar orqali ustuvorliklarni boshqarish usuli",
+        "bulutli xizmatlardan foydalanish maqsadi, modeli, xavfsizligi va migratsiyasini belgilovchi yondashuv"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 220,
+      "question": "Amaliy vaziyatda mutaxassis raqamli o‘zgarishning texnologik, operatsion, moliyaviy yoki inson omiliga oid xavflarini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Transformation risk",
+        "Digital maturity",
+        "OKR",
+        "Target Operating Model"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 221,
+      "question": "Quyidagi variantlarni taqqoslang. “Payment system” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "to‘lovlarni uzatish, qayta ishlash, kliring va hisob-kitob qilish qoidalari hamda infratuzilmasi",
+        "to‘lovlarni real vaqt rejimida individual va yakuniy hisob-kitob qiluvchi tizim",
+        "savdogarga karta to‘lovlarini qabul qilish xizmatini ko‘rsatuvchi moliyaviy institut",
+        "karta operatsiyasi bo‘yicha nizoli summani belgilangan tartibda qaytarish jarayoni"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 222,
+      "question": "Bankda qaror qabul qilish jarayonida “to‘lov majburiyatlarini hisoblash va o‘zaro talablarni aniqlash jarayoni” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Clearing",
+        "Merchant",
+        "ACH",
+        "Payment gateway"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 223,
+      "question": "Settlementga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "to‘lov bo‘yicha yakuniy pul mablag‘larini hisoblar o‘rtasida o‘tkazish",
+        "mijozga to‘lov kartasi yoki to‘lov vositasini chiqaruvchi institut",
+        "to‘lovlarni real vaqt rejimida individual va yakuniy hisob-kitob qiluvchi tizim",
+        "onlayn karta to‘lovida qo‘shimcha autentifikatsiya va risk tekshiruvini ta’minlovchi standart"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 224,
+      "question": "Raqamli bank amaliyotida to‘lovlarni real vaqt rejimida individual va yakuniy hisob-kitob qiluvchi tizim uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "RTGS",
+        "Cross-border payment",
+        "Merchant",
+        "Chargeback"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 225,
+      "question": "Tahliliy savol: “ACH” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "ko‘p sonli elektron to‘lovlarni odatda paketli tarzda qayta ishlovchi kliring tizimi",
+        "to‘lov vositasi yoki tranzaksiyadan ruxsatsiz moliyaviy foyda olish uchun foydalanish",
+        "savdogarga karta to‘lovlarini qabul qilish xizmatini ko‘rsatuvchi moliyaviy institut",
+        "yaqin masofali simsiz aloqa orqali kontaktsiz to‘lov qilish usuli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 226,
+      "question": "Kasbiy vaziyat: bank mutaxassisi emitentga talabni ifodalovchi va elektron shaklda saqlanadigan oldindan to‘langan pul qiymati bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Electronic money",
+        "Cross-border payment",
+        "Payment fraud",
+        "QR payment"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 227,
+      "question": "Tushunchalarni farqlash uchun “E-wallet” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "elektron to‘lov vositalari yoki elektron pulni boshqarish uchun raqamli hamyon",
+        "to‘lovlarni real vaqt rejimida individual va yakuniy hisob-kitob qiluvchi tizim",
+        "yaqin masofali simsiz aloqa orqali kontaktsiz to‘lov qilish usuli",
+        "ko‘p sonli elektron to‘lovlarni odatda paketli tarzda qayta ishlovchi kliring tizimi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 228,
+      "question": "To‘lov tizimlari va elektron pullar bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “QR kod orqali to‘lov ma’lumotlarini uzatish va to‘lovni boshlash usuli”?",
+      "options": [
+        "QR payment",
+        "ACH",
+        "Electronic money",
+        "Settlement"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 229,
+      "question": "Nazariy bilimni tekshirish: “NFC payment” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "yaqin masofali simsiz aloqa orqali kontaktsiz to‘lov qilish usuli",
+        "turli to‘lov tizimlari va provayderlarining o‘zaro ishlash qobiliyati",
+        "to‘lov vositasi yoki tranzaksiyadan ruxsatsiz moliyaviy foyda olish uchun foydalanish",
+        "savdogarga karta to‘lovlarini qabul qilish xizmatini ko‘rsatuvchi moliyaviy institut"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 230,
+      "question": "Bank xodimi “karta rekvizitini tranzaksiyada xavfsiz token bilan almashtirish” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Tokenization",
+        "3-D Secure",
+        "Instant payment",
+        "Payment gateway"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 231,
+      "question": "To‘lov tizimlari va elektron pullar doirasida quyidagi masala ko‘rib chiqilmoqda: “Payment gateway” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "savdogar va to‘lov infratuzilmasi o‘rtasida tranzaksiya ma’lumotini xavfsiz uzatuvchi xizmat",
+        "mijozga to‘lov kartasi yoki to‘lov vositasini chiqaruvchi institut",
+        "turli mamlakat yoki yurisdiksiyalar o‘rtasida amalga oshiriladigan to‘lov",
+        "to‘lov bo‘yicha yakuniy pul mablag‘larini hisoblar o‘rtasida o‘tkazish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 232,
+      "question": "Amaliy vaziyatda mutaxassis savdogarga karta to‘lovlarini qabul qilish xizmatini ko‘rsatuvchi moliyaviy institutni to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Acquirer",
+        "Payment fraud",
+        "Clearing",
+        "Issuer"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 233,
+      "question": "Quyidagi variantlarni taqqoslang. “Issuer” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "mijozga to‘lov kartasi yoki to‘lov vositasini chiqaruvchi institut",
+        "onlayn karta to‘lovida qo‘shimcha autentifikatsiya va risk tekshiruvini ta’minlovchi standart",
+        "tovar yoki xizmat uchun elektron to‘lov qabul qiluvchi savdo subyekti",
+        "turli mamlakat yoki yurisdiksiyalar o‘rtasida amalga oshiriladigan to‘lov"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 234,
+      "question": "Bankda qaror qabul qilish jarayonida “tovar yoki xizmat uchun elektron to‘lov qabul qiluvchi savdo subyekti” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Merchant",
+        "Cross-border payment",
+        "Payment gateway",
+        "Instant payment"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 235,
+      "question": "Chargebackga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "karta operatsiyasi bo‘yicha nizoli summani belgilangan tartibda qaytarish jarayoni",
+        "to‘lov bo‘yicha yakuniy pul mablag‘larini hisoblar o‘rtasida o‘tkazish",
+        "to‘lovlarni real vaqt rejimida individual va yakuniy hisob-kitob qiluvchi tizim",
+        "savdogar va to‘lov infratuzilmasi o‘rtasida tranzaksiya ma’lumotini xavfsiz uzatuvchi xizmat"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 236,
+      "question": "Raqamli bank amaliyotida onlayn karta to‘lovida qo‘shimcha autentifikatsiya va risk tekshiruvini ta’minlovchi standart uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "3-D Secure",
+        "Chargeback",
+        "Cross-border payment",
+        "Payment fraud"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 237,
+      "question": "Tahliliy savol: “Instant payment” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "mablag‘ni qisqa vaqt ichida 24/7 oluvchiga yetkazishga mo‘ljallangan to‘lov",
+        "mijozga to‘lov kartasi yoki to‘lov vositasini chiqaruvchi institut",
+        "karta rekvizitini tranzaksiyada xavfsiz token bilan almashtirish",
+        "tovar yoki xizmat uchun elektron to‘lov qabul qiluvchi savdo subyekti"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 238,
+      "question": "Kasbiy vaziyat: bank mutaxassisi turli mamlakat yoki yurisdiksiyalar o‘rtasida amalga oshiriladigan to‘lov bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Cross-border payment",
+        "Settlement",
+        "Payment fraud",
+        "Payment gateway"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 239,
+      "question": "Tushunchalarni farqlash uchun “Interoperability” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "turli to‘lov tizimlari va provayderlarining o‘zaro ishlash qobiliyati",
+        "yaqin masofali simsiz aloqa orqali kontaktsiz to‘lov qilish usuli",
+        "karta rekvizitini tranzaksiyada xavfsiz token bilan almashtirish",
+        "ko‘p sonli elektron to‘lovlarni odatda paketli tarzda qayta ishlovchi kliring tizimi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 240,
+      "question": "To‘lov tizimlari va elektron pullar bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “to‘lov vositasi yoki tranzaksiyadan ruxsatsiz moliyaviy foyda olish uchun foydalanish”?",
+      "options": [
+        "Payment fraud",
+        "Acquirer",
+        "Issuer",
+        "Tokenization"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 241,
+      "question": "Nazariy bilimni tekshirish: “Digital lending” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "kredit jarayonining ariza, baholash, qaror va xizmat ko‘rsatish bosqichlarini raqamli kanalda bajarish",
+        "mijozning qaytarish qobiliyati va manfaatini hisobga olgan mas’uliyatli kreditlash",
+        "qarz to‘lovlarining qarz oluvchi daromadiga nisbati",
+        "vaqt o‘tishi bilan ma’lumot taqsimoti o‘zgarib model samaradorligining pasayishi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 242,
+      "question": "Bank xodimi “qarz oluvchining kredit riskini statistik yoki algoritmik ball orqali baholash” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Credit scoring",
+        "Explainable credit model",
+        "Early warning system",
+        "Open banking lending"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 243,
+      "question": "Kreditlash va fintex doirasida quyidagi masala ko‘rib chiqilmoqda: “Alternative data” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "an’anaviy kredit tarixidan tashqari qo‘shimcha ma’lumotlardan risk baholashda foydalanish",
+        "raqamli platforma orqali kredit takliflari va moliyalashtiruvchilarni bog‘lash modeli",
+        "ariza yoki tranzaksiyaning firibgarlik ehtimolini ball orqali baholash",
+        "platforma orqali qarz oluvchi va investorlarni bevosita bog‘laydigan kreditlash modeli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 244,
+      "question": "Amaliy vaziyatda mutaxassis kredit arizasining risk, daromad va shartlarini baholash jarayonini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Underwriting",
+        "Financial inclusion",
+        "BNPL",
+        "Alternative data"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 245,
+      "question": "Quyidagi variantlarni taqqoslang. “Loan origination system” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "kredit arizasini qabul qilishdan qaror va rasmiylashtirishgacha boshqaruvchi tizim",
+        "vaqt o‘tishi bilan ma’lumot taqsimoti o‘zgarib model samaradorligining pasayishi",
+        "ariza yoki tranzaksiyaning firibgarlik ehtimolini ball orqali baholash",
+        "xaridni hozir amalga oshirib, to‘lovni keyinroq yoki qismlarga bo‘lib to‘lash modeli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 246,
+      "question": "Bankda qaror qabul qilish jarayonida “xaridni hozir amalga oshirib, to‘lovni keyinroq yoki qismlarga bo‘lib to‘lash modeli” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "BNPL",
+        "Credit scoring",
+        "P2P lending",
+        "Automated decisioning"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 247,
+      "question": "P2P lendingga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "platforma orqali qarz oluvchi va investorlarni bevosita bog‘laydigan kreditlash modeli",
+        "belgilangan qoidalar va modellar asosida kredit qarorini avtomatik shakllantirish",
+        "aholi va biznesning zarur moliyaviy xizmatlardan maqbul shartlarda foydalanish imkoniyati",
+        "qarz to‘lovlarining qarz oluvchi daromadiga nisbati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 248,
+      "question": "Raqamli bank amaliyotida raqamli platforma orqali kredit takliflari va moliyalashtiruvchilarni bog‘lash modeli uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Marketplace lending",
+        "Debt-to-income",
+        "Collections",
+        "P2P lending"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 249,
+      "question": "Tahliliy savol: “Default probability” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "qarz oluvchining belgilangan davrda majburiyatni bajarmaslik ehtimoli",
+        "qarz to‘lovlarining qarz oluvchi daromadiga nisbati",
+        "vaqt o‘tishi bilan ma’lumot taqsimoti o‘zgarib model samaradorligining pasayishi",
+        "belgilangan qoidalar va modellar asosida kredit qarorini avtomatik shakllantirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 250,
+      "question": "Kasbiy vaziyat: bank mutaxassisi to‘lovlari jiddiy kechikkan yoki qaytishi muammoli bo‘lgan kredit bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "NPL",
+        "Credit scoring",
+        "Loan origination system",
+        "Default probability"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 251,
+      "question": "Tushunchalarni farqlash uchun “Debt-to-income” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "qarz to‘lovlarining qarz oluvchi daromadiga nisbati",
+        "to‘lovlari jiddiy kechikkan yoki qaytishi muammoli bo‘lgan kredit",
+        "kredit arizasining risk, daromad va shartlarini baholash jarayoni",
+        "kredit sifati yomonlashishini oldindan ko‘rsatuvchi indikatorlar tizimi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 252,
+      "question": "Kreditlash va fintex bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “ariza yoki tranzaksiyaning firibgarlik ehtimolini ball orqali baholash”?",
+      "options": [
+        "Fraud scoring",
+        "Early warning system",
+        "Loan origination system",
+        "Automated decisioning"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 253,
+      "question": "Nazariy bilimni tekshirish: “Explainable credit model” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "kredit qaroriga ta’sir qilgan asosiy omillarni tushuntira oladigan model",
+        "kredit jarayonining ariza, baholash, qaror va xizmat ko‘rsatish bosqichlarini raqamli kanalda bajarish",
+        "ariza yoki tranzaksiyaning firibgarlik ehtimolini ball orqali baholash",
+        "belgilangan qoidalar va modellar asosida kredit qarorini avtomatik shakllantirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 254,
+      "question": "Bank xodimi “vaqt o‘tishi bilan ma’lumot taqsimoti o‘zgarib model samaradorligining pasayishi” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Model drift",
+        "Marketplace lending",
+        "Fraud scoring",
+        "Early warning system"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 255,
+      "question": "Kreditlash va fintex doirasida quyidagi masala ko‘rib chiqilmoqda: “Open banking lending” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "mijoz roziligi bilan bank hisob ma’lumotlaridan kredit baholashda foydalanish",
+        "kredit jarayonining ariza, baholash, qaror va xizmat ko‘rsatish bosqichlarini raqamli kanalda bajarish",
+        "qarz to‘lovlarining qarz oluvchi daromadiga nisbati",
+        "raqamli platforma orqali kredit takliflari va moliyalashtiruvchilarni bog‘lash modeli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 256,
+      "question": "Amaliy vaziyatda mutaxassis belgilangan qoidalar va modellar asosida kredit qarorini avtomatik shakllantirishni to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Automated decisioning",
+        "Loan origination system",
+        "Financial inclusion",
+        "Credit scoring"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 257,
+      "question": "Quyidagi variantlarni taqqoslang. “Collections” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "muddati o‘tgan qarzdorlikni undirish va qaytarishni boshqarish jarayoni",
+        "kredit jarayonining ariza, baholash, qaror va xizmat ko‘rsatish bosqichlarini raqamli kanalda bajarish",
+        "mijoz roziligi bilan bank hisob ma’lumotlaridan kredit baholashda foydalanish",
+        "belgilangan qoidalar va modellar asosida kredit qarorini avtomatik shakllantirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 258,
+      "question": "Bankda qaror qabul qilish jarayonida “kredit sifati yomonlashishini oldindan ko‘rsatuvchi indikatorlar tizimi” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Early warning system",
+        "Collections",
+        "Loan origination system",
+        "P2P lending"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 259,
+      "question": "Xatoni aniqlash topshirig‘i: Responsible lendingga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "mijozning qaytarish qobiliyati va manfaatini hisobga olgan mas’uliyatli kreditlash",
+        "kredit arizasining risk, daromad va shartlarini baholash jarayoni",
+        "to‘lovlari jiddiy kechikkan yoki qaytishi muammoli bo‘lgan kredit",
+        "raqamli platforma orqali kredit takliflari va moliyalashtiruvchilarni bog‘lash modeli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 260,
+      "question": "Raqamli bank amaliyotida aholi va biznesning zarur moliyaviy xizmatlardan maqbul shartlarda foydalanish imkoniyati uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Financial inclusion",
+        "Alternative data",
+        "Open banking lending",
+        "Underwriting"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 261,
+      "question": "Tahliliy savol: “WealthTech” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "investitsiya va boylikni boshqarish xizmatlarini texnologiyalar orqali takomillashtirish sohasi",
+        "qimmatli qog‘ozlar savdosini raqamli platforma orqali taqdim etuvchi brokerlik xizmati",
+        "qimmat aktivning to‘liq birligini emas, uning ulushini sotib olish imkoniyati",
+        "investorning yo‘qotish va qiymat tebranishiga qanchalik bardosh bera olishi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 262,
+      "question": "Kasbiy vaziyat: bank mutaxassisi algoritmlar yordamida avtomatlashtirilgan investitsiya tavsiyasi va portfel boshqaruvi xizmati bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Robo-advisor",
+        "Equity crowdfunding",
+        "Fintech valuation",
+        "Fractional investing"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 263,
+      "question": "Tushunchalarni farqlash uchun “Portfolio” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "investorning turli aktivlardan tashkil topgan investitsiyalar majmui",
+        "riskni kamaytirish uchun mablag‘ni turli aktiv va yo‘nalishlarga taqsimlash",
+        "investorlarga loyiha yoki kompaniyada ulush evaziga mablag‘ kiritish imkonini beruvchi model",
+        "qimmatli qog‘ozlar savdosini raqamli platforma orqali taqdim etuvchi brokerlik xizmati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 264,
+      "question": "Fintex sohasida investitsiyalar va aktivlarni boshqarish bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “riskni kamaytirish uchun mablag‘ni turli aktiv va yo‘nalishlarga taqsimlash”?",
+      "options": [
+        "Diversification",
+        "Venture capital",
+        "Robo-advisor",
+        "Equity crowdfunding"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 265,
+      "question": "Nazariy bilimni tekshirish: “Asset allocation” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "portfel mablag‘larini aktiv sinflari o‘rtasida strategik taqsimlash",
+        "investorlarga loyiha yoki kompaniyada ulush evaziga mablag‘ kiritish imkonini beruvchi model",
+        "bozor narxlari, stavkalar yoki kurslar o‘zgarishi natijasida zarar ko‘rish riski",
+        "investorning turli aktivlardan tashkil topgan investitsiyalar majmui"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 266,
+      "question": "Bank xodimi “investorning yo‘qotish va qiymat tebranishiga qanchalik bardosh bera olishi” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Risk tolerance",
+        "Asset allocation",
+        "Crowdfunding",
+        "Market risk"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 267,
+      "question": "Fintex sohasida investitsiyalar va aktivlarni boshqarish doirasida quyidagi masala ko‘rib chiqilmoqda: “Rebalancing” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "portfel ulushlarini maqsadli asset allocationga qaytarish jarayoni",
+        "ekologik, ijtimoiy va korporativ boshqaruv omillarini investitsiya qaroriga kiritish",
+        "investorning yo‘qotish va qiymat tebranishiga qanchalik bardosh bera olishi",
+        "aktivlarni boshqaruvchi tashkilot nazoratidagi jami aktivlar qiymati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 268,
+      "question": "Amaliy vaziyatda mutaxassis birjada savdo qilinadigan va aktivlar savatini kuzatuvchi investitsiya fondini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "ETF",
+        "Social trading",
+        "AUM",
+        "Robo-advisor"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 269,
+      "question": "Quyidagi variantlarni taqqoslang. “Fractional investing” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "qimmat aktivning to‘liq birligini emas, uning ulushini sotib olish imkoniyati",
+        "algoritmlar yordamida avtomatlashtirilgan investitsiya tavsiyasi va portfel boshqaruvi xizmati",
+        "ko‘p sonli ishtirokchilardan platforma orqali kichik mablag‘lar yig‘ib loyihani moliyalashtirish",
+        "boshqa investorlarning strategiya yoki bitimlarini kuzatish va ayrim hollarda nusxalash modeli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 270,
+      "question": "Bankda qaror qabul qilish jarayonida “oldindan belgilangan algoritmlar asosida savdo buyurtmalarini avtomatik bajarish” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Algorithmic trading",
+        "Fractional investing",
+        "Robo-advisor",
+        "Rebalancing"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 271,
+      "question": "Social tradingga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "boshqa investorlarning strategiya yoki bitimlarini kuzatish va ayrim hollarda nusxalash modeli",
+        "ko‘p sonli ishtirokchilardan platforma orqali kichik mablag‘lar yig‘ib loyihani moliyalashtirish",
+        "qimmat aktivning to‘liq birligini emas, uning ulushini sotib olish imkoniyati",
+        "riskni kamaytirish uchun mablag‘ni turli aktiv va yo‘nalishlarga taqsimlash"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 272,
+      "question": "Raqamli bank amaliyotida ko‘p sonli ishtirokchilardan platforma orqali kichik mablag‘lar yig‘ib loyihani moliyalashtirish uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Crowdfunding",
+        "AUM",
+        "Social trading",
+        "Venture capital"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 273,
+      "question": "Tahliliy savol: “Equity crowdfunding” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "investorlarga loyiha yoki kompaniyada ulush evaziga mablag‘ kiritish imkonini beruvchi model",
+        "qimmatli qog‘ozlar savdosini raqamli platforma orqali taqdim etuvchi brokerlik xizmati",
+        "qimmat aktivning to‘liq birligini emas, uning ulushini sotib olish imkoniyati",
+        "ko‘p sonli ishtirokchilardan platforma orqali kichik mablag‘lar yig‘ib loyihani moliyalashtirish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 274,
+      "question": "Kasbiy vaziyat: bank mutaxassisi yuqori o‘sish potensialiga ega yosh kompaniyalarga risk kapitali kiritish bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Venture capital",
+        "Portfolio",
+        "Fintech valuation",
+        "Risk tolerance"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 275,
+      "question": "Tushunchalarni farqlash uchun “Fintech valuation” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "fintex kompaniyasining iqtisodiy qiymatini baholash jarayoni",
+        "investorning turli aktivlardan tashkil topgan investitsiyalar majmui",
+        "boshqa investorlarning strategiya yoki bitimlarini kuzatish va ayrim hollarda nusxalash modeli",
+        "oldindan belgilangan algoritmlar asosida savdo buyurtmalarini avtomatik bajarish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 276,
+      "question": "Fintex sohasida investitsiyalar va aktivlarni boshqarish bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “aktivlarni boshqaruvchi tashkilot nazoratidagi jami aktivlar qiymati”?",
+      "options": [
+        "AUM",
+        "Crowdfunding",
+        "Fintech valuation",
+        "Risk tolerance"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 277,
+      "question": "Nazariy bilimni tekshirish: “ESG investing” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "ekologik, ijtimoiy va korporativ boshqaruv omillarini investitsiya qaroriga kiritish",
+        "qimmat aktivning to‘liq birligini emas, uning ulushini sotib olish imkoniyati",
+        "algoritmlar yordamida avtomatlashtirilgan investitsiya tavsiyasi va portfel boshqaruvi xizmati",
+        "yuqori o‘sish potensialiga ega yosh kompaniyalarga risk kapitali kiritish"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 278,
+      "question": "Bank xodimi “qimmatli qog‘ozlar savdosini raqamli platforma orqali taqdim etuvchi brokerlik xizmati” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Digital brokerage",
+        "Risk tolerance",
+        "ESG investing",
+        "Crowdfunding"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 279,
+      "question": "Fintex sohasida investitsiyalar va aktivlarni boshqarish doirasida quyidagi masala ko‘rib chiqilmoqda: “Suitability” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "investitsiya mahsulotining mijoz maqsadi, tajribasi va risk profiliga mosligini baholash",
+        "algoritmlar yordamida avtomatlashtirilgan investitsiya tavsiyasi va portfel boshqaruvi xizmati",
+        "investorning turli aktivlardan tashkil topgan investitsiyalar majmui",
+        "portfel mablag‘larini aktiv sinflari o‘rtasida strategik taqsimlash"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 280,
+      "question": "Amaliy vaziyatda mutaxassis bozor narxlari, stavkalar yoki kurslar o‘zgarishi natijasida zarar ko‘rish riskini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "Market risk",
+        "Crowdfunding",
+        "Robo-advisor",
+        "Equity crowdfunding"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 281,
+      "question": "Quyidagi variantlarni taqqoslang. “Cryptocurrency” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "kriptografiya va taqsimlangan reyestr texnologiyasiga tayanuvchi raqamli aktiv turi",
+        "kriptoaktivlardan noqonuniy mablag‘larni yashirish yoki uzatishda foydalanish ehtimoli bilan bog‘liq risk",
+        "mijozning raqamli aktivlari yoki kalitlarini xavfsiz saqlash xizmati",
+        "markaziy bank tomonidan chiqariladigan raqamli markaziy bank puli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 282,
+      "question": "Bankda qaror qabul qilish jarayonida “tranzaksiyalar bloklar ketma-ketligida taqsimlangan tarzda qayd etiladigan reyestr texnologiyasi” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Blockchain",
+        "Financial message",
+        "CBDC",
+        "Token"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 283,
+      "question": "Distributed Ledgerga mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "ma’lumot nusxalari bir nechta tarmoq ishtirokchilarida sinxron saqlanadigan reyestr",
+        "raqamli aktivlar ustidan nazorat va tranzaksiyani imzolash uchun maxfiy kriptografik kalit",
+        "kriptografiya va taqsimlangan reyestr texnologiyasiga tayanuvchi raqamli aktiv turi",
+        "hisoblash resurslari orqali blok yaratish huquqini isbotlashga asoslangan konsensus mexanizmi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 284,
+      "question": "Raqamli bank amaliyotida taqsimlangan tarmoq ishtirokchilarining reyestr holati bo‘yicha kelishuvga erishish usuli uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Consensus mechanism",
+        "Interoperability",
+        "Proof of Work",
+        "Public key"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 285,
+      "question": "Tahliliy savol: “Proof of Work” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "hisoblash resurslari orqali blok yaratish huquqini isbotlashga asoslangan konsensus mexanizmi",
+        "moliyaviy xabar almashinuvi uchun boy strukturali ma’lumot modeliga ega xalqaro standart",
+        "blokcheyndagi aktivlarga kirish uchun kriptografik kalitlarni boshqaruvchi vosita",
+        "blokcheynda belgilangan shartlar bajarilganda avtomatik ishlaydigan dasturiy kod"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 286,
+      "question": "Kasbiy vaziyat: bank mutaxassisi validator tanlashda tarmoqdagi garovga qo‘yilgan aktiv ulushiga tayanuvchi konsensus mexanizmi bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Proof of Stake",
+        "Stablecoin",
+        "Custody",
+        "Distributed Ledger"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 287,
+      "question": "Tushunchalarni farqlash uchun “Stablecoin” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "qiymatini fiat pul yoki boshqa aktivga bog‘lashga intiluvchi kriptoaktiv",
+        "ma’lumot nusxalari bir nechta tarmoq ishtirokchilarida sinxron saqlanadigan reyestr",
+        "markaziy bank tomonidan chiqariladigan raqamli markaziy bank puli",
+        "blokcheynda belgilangan shartlar bajarilganda avtomatik ishlaydigan dasturiy kod"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 288,
+      "question": "Kriptovalyutalar va ISO bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “blokcheyndagi aktivlarga kirish uchun kriptografik kalitlarni boshqaruvchi vosita”?",
+      "options": [
+        "Crypto wallet",
+        "Financial message",
+        "Private key",
+        "CBDC"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 289,
+      "question": "Nazariy bilimni tekshirish: “Private key” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "raqamli aktivlar ustidan nazorat va tranzaksiyani imzolash uchun maxfiy kriptografik kalit",
+        "blokcheyndagi aktivlarga kirish uchun kriptografik kalitlarni boshqaruvchi vosita",
+        "moliyaviy xabar almashinuvi uchun boy strukturali ma’lumot modeliga ega xalqaro standart",
+        "kriptografiya va taqsimlangan reyestr texnologiyasiga tayanuvchi raqamli aktiv turi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 290,
+      "question": "Bank xodimi “ochiq ulashilishi mumkin bo‘lgan va kriptografik identifikatsiyada ishlatiladigan kalit” bo‘yicha mijozga tushuntirish bermoqda. Qaysi variant mazmunni eng aniq ifodalaydi?",
+      "options": [
+        "Public key",
+        "Proof of Work",
+        "Interoperability",
+        "Custody"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 291,
+      "question": "Kriptovalyutalar va ISO doirasida quyidagi masala ko‘rib chiqilmoqda: “Smart contract” tushunchasining eng to‘g‘ri mazmunini aniqlang.. Eng maqbul javobni tanlang.",
+      "options": [
+        "blokcheynda belgilangan shartlar bajarilganda avtomatik ishlaydigan dasturiy kod",
+        "to‘lov yoki boshqa moliyaviy operatsiya haqida tizimlar o‘rtasida uzatiladigan strukturali xabar",
+        "blokcheyn yoki boshqa raqamli platformada ma’lum huquq yoki qiymatni ifodalovchi raqamli birlik",
+        "moliyaviy xabar almashinuvi uchun boy strukturali ma’lumot modeliga ega xalqaro standart"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 292,
+      "question": "Amaliy vaziyatda mutaxassis markazlashgan moliyaviy vositachilarsiz blokcheyn protokollari orqali moliyaviy xizmatlar ekotizimini to‘g‘ri talqin qilishi kerak. Qaysi javobni tanlashi lozim?",
+      "options": [
+        "DeFi",
+        "Proof of Work",
+        "Distributed Ledger",
+        "Smart contract"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 293,
+      "question": "Quyidagi variantlarni taqqoslang. “CBDC” tushunchasining eng to‘g‘ri mazmunini aniqlang.?",
+      "options": [
+        "markaziy bank tomonidan chiqariladigan raqamli markaziy bank puli",
+        "validator tanlashda tarmoqdagi garovga qo‘yilgan aktiv ulushiga tayanuvchi konsensus mexanizmi",
+        "hisoblash resurslari orqali blok yaratish huquqini isbotlashga asoslangan konsensus mexanizmi",
+        "turli moliyaviy yoki texnologik tizimlarning o‘zaro ma’lumot almashib ishlash qobiliyati"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 294,
+      "question": "Bankda qaror qabul qilish jarayonida “blokcheyn yoki boshqa raqamli platformada ma’lum huquq yoki qiymatni ifodalovchi raqamli birlik” mazmunini chalkashtirmaslik talab etiladi. Qaysi variant to‘g‘ri?",
+      "options": [
+        "Token",
+        "Financial message",
+        "Consensus mechanism",
+        "Proof of Work"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 295,
+      "question": "Crypto exchangega mos keladigan to‘g‘ri izohni belgilang.",
+      "options": [
+        "kriptoaktivlarni sotib olish, sotish yoki almashtirish imkonini beruvchi platforma",
+        "blokcheyndagi aktivlarga kirish uchun kriptografik kalitlarni boshqaruvchi vosita",
+        "blokcheynda belgilangan shartlar bajarilganda avtomatik ishlaydigan dasturiy kod",
+        "markazlashgan moliyaviy vositachilarsiz blokcheyn protokollari orqali moliyaviy xizmatlar ekotizimi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 296,
+      "question": "Raqamli bank amaliyotida mijozning raqamli aktivlari yoki kalitlarini xavfsiz saqlash xizmati uchradi. Uni to‘g‘ri tavsiflaydigan variantni aniqlang.",
+      "options": [
+        "Custody",
+        "Stablecoin",
+        "Private key",
+        "Interoperability"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 297,
+      "question": "Tahliliy savol: “ISO 20022” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Javoblar ichidan mazmunan eng asoslanganini tanlang.",
+      "options": [
+        "moliyaviy xabar almashinuvi uchun boy strukturali ma’lumot modeliga ega xalqaro standart",
+        "turli moliyaviy yoki texnologik tizimlarning o‘zaro ma’lumot almashib ishlash qobiliyati",
+        "to‘lov yoki boshqa moliyaviy operatsiya haqida tizimlar o‘rtasida uzatiladigan strukturali xabar",
+        "ma’lumot nusxalari bir nechta tarmoq ishtirokchilarida sinxron saqlanadigan reyestr"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 298,
+      "question": "Kasbiy vaziyat: bank mutaxassisi to‘lov yoki boshqa moliyaviy operatsiya haqida tizimlar o‘rtasida uzatiladigan strukturali xabar bo‘yicha tavsiya tayyorlamoqda. Qaysi ta’rifga tayanishi kerak?",
+      "options": [
+        "Financial message",
+        "Smart contract",
+        "Blockchain",
+        "Proof of Stake"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 299,
+      "question": "Tushunchalarni farqlash uchun “Interoperability” tushunchasining eng to‘g‘ri mazmunini aniqlang.? Eng aniq variantni belgilang.",
+      "options": [
+        "turli moliyaviy yoki texnologik tizimlarning o‘zaro ma’lumot almashib ishlash qobiliyati",
+        "raqamli aktivlar ustidan nazorat va tranzaksiyani imzolash uchun maxfiy kriptografik kalit",
+        "kriptoaktivlardan noqonuniy mablag‘larni yashirish yoki uzatishda foydalanish ehtimoli bilan bog‘liq risk",
+        "qiymatini fiat pul yoki boshqa aktivga bog‘lashga intiluvchi kriptoaktiv"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 300,
+      "question": "Kriptovalyutalar va ISO bo‘yicha bilimni amaliyotga qo‘llang: Quyidagi ta’rif qaysi tushunchaga tegishli: “kriptoaktivlardan noqonuniy mablag‘larni yashirish yoki uzatishda foydalanish ehtimoli bilan bog‘liq risk”?",
+      "options": [
+        "Crypto AML risk",
+        "Custody",
+        "Financial message",
+        "Public key"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}
